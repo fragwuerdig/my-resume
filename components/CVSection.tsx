@@ -22,6 +22,7 @@ export function CVSection({title, stations, presentLabel}:CVSectionProps) {
                         from={prop.from}
                         to={prop.to}
                         bullets={prop.bullets}
+                        skills={prop.skills}
                         isLast={index === stations.length - 1}
                         presentLabel={presentLabel}
                     />

@@ -53,6 +53,7 @@ export interface SiteContent {
         from: string;
         to?: string;
         bullets: string[];
+        skills: string[];
       }>;
     }>;
   };

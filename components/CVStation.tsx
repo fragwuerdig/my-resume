@@ -1,10 +1,13 @@
 
+import { Badge } from "@/components/ui";
+
 export interface CVStationProps {
     title: string
     where: string
     from: string
     to?: string
     bullets: string[]
+    skills?: string[]
     isLast?: boolean
     presentLabel?: string
 }
@@ -15,6 +18,7 @@ export function CVStation({
     from,
     to,
     bullets,
+    skills = [],
     isLast = false,
     presentLabel = "today"
 }:CVStationProps) {
@@ -39,6 +43,15 @@ export function CVStation({
                             </li>
                         ))}
                     </ul>
+                )}
+                {skills.length > 0 && (
+                    <div className="mt-3 flex flex-wrap gap-2">
+                        {skills.map((skill) => (
+                            <Badge key={skill} variant="outline">
+                                {skill}
+                            </Badge>
+                        ))}
+                    </div>
                 )}
             </div>
         </div>
