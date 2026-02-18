@@ -1,0 +1,179 @@
+{
+  "layout": {
+    "navLinks": [
+      { "href": "/", "display": "Home" },
+      { "href": "/cv", "display": "Resume" },
+      { "href": "/projects", "display": "Projects" },
+      { "href": "/contact", "display": "Contact" }
+    ],
+    "footer": {
+      "rightsReserved": "All rights reserved.",
+      "links": [
+        { "href": "/impressum", "label": "Legal Notice" },
+        { "href": "/datenschutz", "label": "Privacy" }
+      ]
+    }
+  },
+  "home": {
+    "heroGreeting": "Welcome",
+    "heroHeadlinePrefix": "Hi, I am",
+    "heroName": "Till",
+    "heroSummary": "Software engineer with a passion for clean code and elegant solutions. I simplify complex problems and build applications that do not just work, but stand out.",
+    "ctas": {
+      "projects": "View projects",
+      "contact": "Get in touch",
+      "cvDownload": "Download resume"
+    },
+    "about": {
+      "title": "About me",
+      "backgroundTitle": "Background",
+      "backgroundBody": "With a Master's degree in Physics from Humboldt University of Berlin, I bring analytical thinking and scientific methodology into software engineering. My path led from theoretical physics to practical product development.",
+      "focusTitle": "Focus areas",
+      "focusBody": "I specialize in modern web technologies, with a strong focus on React, TypeScript, and Node.js. Clean architecture, testable code, and user-friendly interfaces are central to how I work."
+    },
+    "technologiesTitle": "Technologies",
+    "skills": ["TypeScript", "React", "Next.js", "Node.js", "Python", "PostgreSQL", "Docker", "Git"]
+  },
+  "cv": {
+    "presentLabel": "today",
+    "sidebar": {
+      "name": "Till Mustermann",
+      "title": "Software Engineer",
+      "skillsTitle": "Skills",
+      "socials": [
+        { "type": "github", "href": "https://github.com/till" },
+        { "type": "linkedin", "href": "https://linkedin.com/in/till" },
+        { "type": "x", "href": "https://x.com/till" },
+        { "type": "telegram", "href": "https://t.me/till" },
+        { "type": "email", "href": "mailto:till@example.com" }
+      ]
+    },
+    "sections": [
+      {
+        "title": "Experience",
+        "stations": [
+          {
+            "title": "Lorem Ipsum",
+            "where": "Lorem",
+            "from": "06/2020",
+            "to": "09/2020",
+            "bullets": ["did this", "did that", "delivered results"]
+          },
+          {
+            "title": "Lorem Ipsum",
+            "where": "Lorem",
+            "from": "09/2020",
+            "bullets": ["did this", "did that", "delivered results"]
+          }
+        ]
+      },
+      {
+        "title": "Education",
+        "stations": [
+          {
+            "title": "Master of Science Physics",
+            "where": "Humboldt University of Berlin",
+            "from": "05/2016",
+            "to": "05/2018",
+            "bullets": ["Thesis in density functional theory", "Grade 1.4"]
+          },
+          {
+            "title": "Bachelor of Science Physics",
+            "where": "Humboldt University of Berlin",
+            "from": "09/2012",
+            "to": "05/2016",
+            "bullets": ["Thesis in statistical systems", "Grade 1.7"]
+          },
+          {
+            "title": "Materials Tester Apprenticeship",
+            "where": "Siemens AG, Berlin",
+            "from": "09/2006",
+            "to": "10/2009",
+            "bullets": ["Specialization in metal technology"]
+          },
+          {
+            "title": "High school diploma",
+            "where": "Berlin",
+            "from": "2003",
+            "to": "2006",
+            "bullets": []
+          }
+        ]
+      },
+      {
+        "title": "Further training",
+        "stations": [
+          {
+            "title": "Lorem Ipsum",
+            "where": "Lorem",
+            "from": "06/2020",
+            "to": "09/2020",
+            "bullets": ["did this", "did that", "delivered results"]
+          },
+          {
+            "title": "Lorem Ipsum",
+            "where": "Lorem",
+            "from": "09/2020",
+            "bullets": ["did this", "did that", "delivered results"]
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "A selection of my projects. From small experiments to larger applications, this is what I have been building.",
+    "codeLabel": "Code",
+    "liveDemoLabel": "Live demo",
+    "moreProjectsText": "You can find more projects on GitHub",
+    "moreProjectsLabel": "All projects on GitHub",
+    "moreProjectsUrl": "https://github.com/till",
+    "projects": [
+      {
+        "title": "Portfolio Website",
+        "description": "Personal portfolio website built with Next.js, TypeScript, and Tailwind CSS. Responsive layout with dark mode support.",
+        "tags": ["Next.js", "TypeScript", "Tailwind CSS"],
+        "githubUrl": "https://github.com/till/portfolio",
+        "liveUrl": "https://till.dev"
+      },
+      {
+        "title": "Data Analysis Tool",
+        "description": "Web-based tool for visualizing and analyzing scientific datasets. Built during my time at university.",
+        "tags": ["Python", "React", "D3.js", "FastAPI"],
+        "githubUrl": "https://github.com/till/data-analyzer"
+      },
+      {
+        "title": "Task Management App",
+        "description": "Productivity app with kanban boards, time tracking, and team collaboration. Mobile-first design with PWA support.",
+        "tags": ["React", "Node.js", "PostgreSQL", "Socket.io"],
+        "githubUrl": "https://github.com/till/taskflow",
+        "liveUrl": "https://taskflow.example.com"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Do you have questions or want to collaborate? Fill out the form or contact me directly.",
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "your@email.com",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "What is this about?",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Your message...",
+      "submitLabel": "Send message"
+    },
+    "directContactTitle": "Direct contact",
+    "directLinks": [
+      { "type": "email", "href": "mailto:till@example.com", "label": "till@example.com" },
+      { "type": "github", "href": "https://github.com/till", "label": "github.com/till" },
+      { "type": "linkedin", "href": "https://linkedin.com/in/till", "label": "linkedin.com/in/till" }
+    ],
+    "locationTitle": "Location",
+    "location": "Berlin, Germany",
+    "availabilityTitle": "Availability",
+    "availabilityBody": "Currently open to new projects and collaborations. I usually reply within 24 hours."
+  }
+}

@@ -1,0 +1,47 @@
+
+export interface CVStationProps {
+    title: string
+    where: string
+    from: string
+    to?: string
+    bullets: string[]
+    isLast?: boolean
+    presentLabel?: string
+}
+
+export function CVStation({
+    title, 
+    where,
+    from,
+    to,
+    bullets,
+    isLast = false,
+    presentLabel = "today"
+}:CVStationProps) {
+
+    return (
+        <div className="relative pb-8 last:pb-0">
+            {/* Timeline dot */}
+            <span className="timeline-dot" />
+            
+            {/* Timeline line */}
+            {!isLast && <span className="timeline-line" />}
+            
+            <div className="flex flex-col gap-1 pl-6">
+                <h3 className="text-heading-4">{title}</h3>
+                <p className="text-body text-text-secondary">{where}</p>
+                <p className="text-caption">{from} – {to ? to : presentLabel}</p>
+                {bullets.length > 0 && (
+                    <ul className="mt-2">
+                        {bullets.map((point, index) => (
+                            <li key={index} className="text-body-sm">
+                                {point}
+                            </li>
+                        ))}
+                    </ul>
+                )}
+            </div>
+        </div>
+    )
+
+}

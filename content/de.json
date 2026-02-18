@@ -1,0 +1,275 @@
+{
+  "layout": {
+    "navLinks": [
+      { "href": "/", "display": "Home" },
+      { "href": "/cv", "display": "Lebenslauf" },
+      { "href": "/projects", "display": "Projekte" },
+      { "href": "/contact", "display": "Kontakt" }
+    ],
+    "footer": {
+      "rightsReserved": "Alle Rechte vorbehalten.",
+      "links": [
+        { "href": "/impressum", "label": "Impressum" },
+        { "href": "/datenschutz", "label": "Datenschutz" }
+      ]
+    }
+  },
+  "home": {
+    "heroGreeting": "Willkommen",
+    "heroHeadlinePrefix": "Hallo, ich bin",
+    "heroName": "Till",
+    "heroSummary": "Softwareentwickler mit Leidenschaft für sauberen Code und elegante Lösungen. Ich bringe komplexe Probleme auf den Punkt und entwickle Front- und Backendanwendungen, die nicht nur funktionieren, sondern begeistern.",
+    "ctas": {
+      "projects": "Projekte ansehen",
+      "contact": "Kontakt aufnehmen",
+      "cvDownload": "CV Download"
+    },
+    "about": {
+      "title": "Über mich",
+      "backgroundTitle": "Hintergrund",
+      "backgroundBody": "Mit einem Master in Physik erworben an der Humboldt Universität zu Berlin bringe ich analytisches Denken und eine wissenschaftliche Methodik in das Softwareengineering ein. Mein Weg führte mich von der computergestützten theoretischen Physik über eingebettete Hard- und Softwaresysteme zur Fullstack Praxis des Web2 und Web3.",
+      "focusTitle": "Schwerpunkte",
+      "focusBody": "Ich spezialisiere mich auf moderne Webtechnologien, mit besonderem Fokus auf React, TypeScript und Node.js. Saubere Architektur, testbarer Code und benutzerfreundliche Interfaces sind meine Leidenschaft."
+    },
+    "technologiesTitle": "Technologien",
+    "skills": ["TypeScript", "React", "Next.js", "Node.js", "Python", "PostgreSQL", "Docker", "Git"]
+  },
+  "cv": {
+    "presentLabel": "heute",
+    "sidebar": {
+      "name": "Till Ziegler",
+      "title": "Softwareentwickler",
+      "skillsTitle": "Skills",
+      "socials": [
+        { "type": "github", "href": "https://github.com/fragwuerdig" },
+        { "type": "linkedin", "href": "https://www.linkedin.com/in/till-ziegler-751368150/" },
+        { "type": "x", "href": "https://x.com/frag_dude" },
+        { "type": "telegram", "href": "https://t.me/LuncGoblins" },
+        { "type": "email", "href": "mailto:help@luncgoblins.com.com" }
+      ]
+    },
+    "sections": [
+      {
+        "title": "Werdegang",
+        "stations": [
+          {
+            "title": "Fullstack Web2 Entwickler",
+            "where": "OneCrypto",
+            "from": "09/2025",
+            "bullets": [
+              "Freelance Projekt und Tech Support",
+              "Fullstack Web2 Anwendung für Krypto-Education",
+              "Bau / Verwaltung des CDN via Cloudflare",
+              "Hosting des Next.js + PostgreSQL Backends (non-vercel)"
+            ]
+          },
+          {
+            "title": "Fullstack Web3 Entwickler",
+            "where": "BruteMove!",
+            "from": "07/2025",
+            "bullets": [
+              "Freelance Fullstack Web3 Chess Game",
+              "Speicherabdruckoptimierte Schachenginge LibBruteMove (Rust)",
+              "BruteMove! Core Smart Contracts (Rust / CosmWasm)",
+              "BruteMove! Webapplikation (React + Tailwind CSS)",
+              "Hosting via Amplify"
+            ]
+          },
+          {
+            "title": "Fullstack Web2 / Web3 Entwickler",
+            "where": "Juris Protocol",
+            "from": "12/2024",
+            "bullets": [
+              "Freelance Projekt und Tech Support",
+              "Web3 Lending / Borrowing Core Smart Contracts",
+              "Off-Chain Automatisierung und Indexing Servers",
+              "Frontend Entwicklung der User Facing Webapplikation"
+            ]
+          },
+          {
+            "title": "Fullstack Web3 Entwickler",
+            "where": "Vector Smart Chain",
+            "from": "01/2024",
+            "bullets": [
+              "Freelance Projekt und Tech Support",
+              "Implementierung einer EVM kompatiblen Blockchain",
+              "Cosmos-SDK & CometBFT basierte Infrastruktur",
+              "ETH <-> VSC Token Bridge (Fullstack)"
+            ]
+          },
+          {
+            "title": "Web3 Backend Entwickler",
+            "where": "CW20 Taxed",
+            "from": "08/2023",
+            "bullets": [
+              "Freelance Projekt und Tech Support",
+              "CW20 Token Contract mit Steuerlogik",
+              "Hochkonfigurierbare taxible Implementierung"
+            ]
+          },
+          {
+            "title": "Web3 Backend Entwickler",
+            "where": "Terra Classic",
+            "from": "01/2022",
+            "bullets": [
+              "Ehrenamtliches Engagement im Terra Classic Ecosystem",
+              "Dezentrales und Community-gesteuertes Umfeld",
+              "Entwicklung / Testing / Deployment des dyncomm SDK Moduls",
+              "Wartung / Upgrades des Terra Classic Tech Stacks",
+              "Peer-Review von Open Source Beiträgen und Bugfixes"
+            ]
+          },
+          {
+            "title": "Softwareentwickler Embedded Linux",
+            "where": "Trumpf Laser GmbH, Berlin & Schramberg",
+            "from": "01/2022",
+            "to": "01/2024",
+            "bullets": [
+              "Mitarbeit an einer Linux Echtzeitlasersteuerung (C++)",
+              "Scrum Umfeld",
+              "Neuentwicklung / Pflege von .Net VS IDE Plugins"
+            ]
+          },
+          {
+            "title": "Softwareentwickler Embedded Linux",
+            "where": "Schleicher Technology Germany, Berlin",
+            "from": "07/2021",
+            "to": "01/2022",
+            "bullets": [
+              "Verantwortung / Pflege eine Linux CNC Steuerung (C++)",
+              "Portierung von Legacy Code von VxWorks auf Linux",
+              "Verantwortung / Pflege der OS Cross-Toolchain",
+              "Entwicklung von CodeSys Komponenten (SPS & C++)"
+            ]
+          },
+          {
+            "title": "Softwareentwickler Embedded Linux",
+            "where": "MCS Micronic Computer Systeme GmbH, Berlin",
+            "from": "06/2019",
+            "to": "07/2021",
+            "bullets": [
+              "Verantwortung / Pflege von Cross-Toolchains (Buildroot, Yocto)",
+              "Implementierung von ISO 15118, IEC 61851 (Charging Station Software)",
+              "Entwicklung von Anwendungen mit Echtzeitanforderungen (FreeRTOS)",
+              "ESP32, STM32, NXP i.MX basierte Projekte",
+              "Linux Kernel Module Entwicklung (C)"
+            ]
+          },
+          {
+            "title": "Wissenschaftlicher Mitarbeiter",
+            "where": "Gesellschaft für Angewandte Informatik e.V., Berlin",
+            "from": "06/2018",
+            "to": "06/2019",
+            "bullets": [
+              "Implementierung von Signalverarbeitungsalgorithmen (Matlab)",
+              "Utility und Tooling Programmierung Frontend (C++ / Qt5)"
+            ]
+          },
+          {
+            "title": "Studentischer Mitarbeiter (Softwareentwicklung)",
+            "where": "Siemens AG (Sector Mobility), Berlin",
+            "from": "04/2015",
+            "to": "09/2015",
+            "bullets": []
+          },
+          {
+            "title": "Werkstoffprüfer",
+            "where": "Siemens AG (Sector Energy), Berlin",
+            "from": "07/2009",
+            "to": "10/2012",
+            "bullets": []
+          }
+        ]
+      },
+      {
+        "title": "Bildungsweg",
+        "stations": [
+          {
+            "title": "Master of Science Physik",
+            "where": "Humboldt Universität zu Berlin",
+            "from": "05/2016",
+            "to": "05/2018",
+            "bullets": ["Abschlussarbeit zur Dichtefunktionaltheorie", "Schnitt 1.4"]
+          },
+          {
+            "title": "Bachelor of Science Physik",
+            "where": "Humboldt Universität zu Berlin",
+            "from": "09/2012",
+            "to": "05/2016",
+            "bullets": ["Abschlussarbeit zu Statistischen Systemen", "Schnitt: 1.7"]
+          },
+          {
+            "title": "Ausbildung zum Werkstoffprüfer",
+            "where": "Siemens AG, Berlin",
+            "from": "09/2006",
+            "to": "10/2009",
+            "bullets": ["Fachrichtung Metalltechnik"]
+          },
+          {
+            "title": "Abitur",
+            "where": "Berlin",
+            "from": "2003",
+            "to": "2006",
+            "bullets": []
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projekte",
+    "intro": "Eine Auswahl meiner Projekte. Von kleinen Experimenten bis zu größeren Anwendungen - hier zeige ich, woran ich gearbeitet habe.",
+    "codeLabel": "Code",
+    "liveDemoLabel": "Live Demo",
+    "moreProjectsText": "Weitere Projekte finden Sie auf GitHub",
+    "moreProjectsLabel": "Alle Projekte auf GitHub",
+    "moreProjectsUrl": "https://github.com/till",
+    "projects": [
+      {
+        "title": "Portfolio Website",
+        "description": "Persönliche Portfolio-Website erstellt mit Next.js, TypeScript und Tailwind CSS. Responsive Design mit Dark Mode Unterstützung.",
+        "tags": ["Next.js", "TypeScript", "Tailwind CSS"],
+        "githubUrl": "https://github.com/till/portfolio",
+        "liveUrl": "https://till.dev"
+      },
+      {
+        "title": "Datenanalyse Tool",
+        "description": "Web-basiertes Tool zur Visualisierung und Analyse von wissenschaftlichen Datensätzen. Entwickelt während meiner Zeit an der Universität.",
+        "tags": ["Python", "React", "D3.js", "FastAPI"],
+        "githubUrl": "https://github.com/till/data-analyzer"
+      },
+      {
+        "title": "Task Management App",
+        "description": "Produktivitäts-App mit Kanban-Board, Zeiterfassung und Team-Kollaboration. Mobile-first Design mit PWA-Unterstützung.",
+        "tags": ["React", "Node.js", "PostgreSQL", "Socket.io"],
+        "githubUrl": "https://github.com/till/taskflow",
+        "liveUrl": "https://taskflow.example.com"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontakt",
+    "intro": "Haben Sie Fragen oder möchten Sie zusammenarbeiten? Füllen Sie das Formular aus oder kontaktieren Sie mich direkt.",
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Ihr Name",
+      "emailLabel": "E-Mail",
+      "emailPlaceholder": "ihre@email.de",
+      "subjectLabel": "Betreff",
+      "subjectPlaceholder": "Worum geht es?",
+      "messageLabel": "Nachricht",
+      "messagePlaceholder": "Ihre Nachricht...",
+      "submitLabel": "Nachricht senden"
+    },
+    "directContactTitle": "Direkter Kontakt",
+    "directLinks": [
+      { "type": "email", "href": "mailto:till@example.com", "label": "till@example.com" },
+      { "type": "github", "href": "https://github.com/till", "label": "github.com/till" },
+      { "type": "linkedin", "href": "https://linkedin.com/in/till", "label": "linkedin.com/in/till" }
+    ],
+    "locationTitle": "Standort",
+    "location": "Berlin, Deutschland",
+    "availabilityTitle": "Verfügbarkeit",
+    "availabilityBody": "Aktuell offen für neue Projekte und Zusammenarbeit. Antwort in der Regel innerhalb von 24 Stunden."
+  }
+}
