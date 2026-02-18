@@ -28,7 +28,7 @@ export function CVStation({
     }
 
     return (
-        <div className="relative pb-8 last:pb-0">
+        <div className={`relative break-inside-avoid ${isLast ? "pb-0" : "pb-10 md:pb-12"}`}>
             {/* Timeline dot */}
             <span className="timeline-dot" />
             
@@ -49,7 +49,7 @@ export function CVStation({
                     </ul>
                 )}
                 {skills.length > 0 && (
-                    <div className="mt-3 flex flex-wrap gap-2">
+                    <div className="mt-4 flex flex-wrap gap-2">
                         {skills.map((skill) => (
                             <Badge key={skill} variant="outline">
                                 {formatSkillLabel(skill)}

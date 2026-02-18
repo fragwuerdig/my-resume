@@ -27,14 +27,18 @@ export default async function RootLayout({
       </head>
       <body className="antialiased min-h-screen text-text-primary bg-bg">
         <div className="flex min-h-screen w-full flex-col">
-          <Header navLinks={content.layout.navLinks} currentLanguage={locale} />
+          <div className="print:hidden">
+            <Header navLinks={content.layout.navLinks} currentLanguage={locale} />
+          </div>
           <main className="flex flex-1 justify-center px-4 py-6 md:py-10">
             <div className="w-full max-w-5xl">{children}</div>
           </main>
-          <Footer
-            rightsReservedLabel={content.layout.footer.rightsReserved}
-            links={content.layout.footer.links}
-          />
+          <div className="print:hidden">
+            <Footer
+              rightsReservedLabel={content.layout.footer.rightsReserved}
+              links={content.layout.footer.links}
+            />
+          </div>
         </div>
       </body>
     </html>

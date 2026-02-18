@@ -34,6 +34,11 @@ export interface SiteContent {
   };
   cv: {
     presentLabel: string;
+    printButtonLabel: string;
+    profile: {
+      title: string;
+      text: string;
+    };
     sidebar: {
       name: string;
       title: string;

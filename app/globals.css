@@ -383,3 +383,75 @@ ul li::marker {
   outline: none;
   box-shadow: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-accent);
 }
+
+.print-mode .print-cv-trigger {
+  display: none !important;
+}
+
+/* Print */
+@page {
+  size: A4;
+  margin: 12mm;
+}
+
+@media print {
+  html, body {
+    height: auto;
+    background: #ffffff;
+    color: #111111;
+  }
+
+  header,
+  footer {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+  }
+
+  .card-lg {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+
+  .sticky-sidebar {
+    position: static !important;
+  }
+
+  .timeline-line {
+    background-color: #d1d5db !important;
+  }
+
+  .print-avoid-break-after {
+    break-after: avoid-page !important;
+    page-break-after: avoid !important;
+  }
+
+  .print-keep-together {
+    break-inside: avoid-page !important;
+    page-break-inside: avoid !important;
+  }
+
+  .print-avoid-break-before {
+    break-before: avoid-page !important;
+    page-break-before: avoid !important;
+  }
+
+  .print-skill-block {
+    display: inline-block;
+    width: 100%;
+    break-inside: avoid-page !important;
+    page-break-inside: avoid !important;
+  }
+
+  .print-skill-categories {
+    break-before: avoid-page !important;
+    page-break-before: avoid !important;
+  }
+
+  .print-cv-trigger {
+    display: none !important;
+  }
+}

@@ -15,3 +15,11 @@ export type { LanguageToggleProps, Language } from "./LanguageToggle"
 
 export { ThemeToggle } from "./ThemeToggle"
 export type { ThemeToggleProps } from "./ThemeToggle"
+
+export { PrintCVButton } from "./PrintCVButton"
+export type { PrintCVButtonProps } from "./PrintCVButton"
+
+export { AutoPrintOnLoad } from "./AutoPrintOnLoad"
+
+export { DownloadCVButton } from "./DownloadCVButton"
+export type { DownloadCVButtonProps } from "./DownloadCVButton"

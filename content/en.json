@@ -63,6 +63,11 @@
   },
   "cv": {
     "presentLabel": "today",
+    "printButtonLabel": "Print CV",
+    "profile": {
+      "title": "Profile",
+      "text": "Versatile software engineer with a background in physics and a strong focus on modern web and backend technologies. I combine analytical thinking with pragmatic execution to turn complex requirements into robust, maintainable, and user-friendly solutions. Clean architecture, clear communication, and continuous improvement of engineering workflows are central to how I work."
+    },
     "sidebar": {
       "name": "Till Mustermann",
       "title": "Software Engineer",

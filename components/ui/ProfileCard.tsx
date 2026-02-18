@@ -69,7 +69,7 @@ export function ProfileCard({
 
       {/* Social Links */}
       {socials.length > 0 && (
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 print:hidden">
           {socials.map((social) => (
             <SocialLink
               key={social.type}

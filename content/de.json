@@ -35,12 +35,12 @@
   "home": {
     "heroGreeting": "Willkommen",
     "heroHeadlinePrefix": "Hallo, ich bin",
-    "heroName": "Till",
+    "heroName": "Till Ziegler",
     "heroSummary": "Softwareentwickler mit Leidenschaft für sauberen Code und elegante Lösungen. Ich bringe komplexe Probleme auf den Punkt und entwickle Front- und Backendanwendungen, die nicht nur funktionieren, sondern begeistern.",
     "ctas": {
       "projects": "Projekte ansehen",
       "contact": "Kontakt aufnehmen",
-      "cvDownload": "CV Download"
+      "cvDownload": "CV Drucken"
     },
     "about": {
       "title": "Über mich",
@@ -63,6 +63,11 @@
   },
   "cv": {
     "presentLabel": "heute",
+    "printButtonLabel": "CV drucken",
+    "profile": {
+      "title": "Profil",
+      "text": "Vielseitiger Softwareentwickler mit Hintergrund in Physik und einem starken Fokus auf moderne Web- und Backend-Technologien. Ich verbinde analytisches Denken mit pragmatischer Umsetzung, um komplexe Anforderungen in robuste, wartbare und benutzerfreundliche Lösungen zu überführen. Besonders wichtig sind mir saubere Architektur, klare Kommunikation im Team und die kontinuierliche Verbesserung von Entwicklungsprozessen."
+    },
     "sidebar": {
       "name": "Till Ziegler",
       "title": "Softwareentwickler",
@@ -189,7 +194,6 @@
             ],
             "skills": [
               "framework: CosmWasm",
-              "framework: CW20",
               "language: Rust"
             ]
           },
@@ -222,7 +226,6 @@
             "skills": [
               "language: C / C++",
               "devops: Linux",
-              "framework: RTOS",
               "framework: .Net",
               "devops: Visual Studio",
               "language: C#"
@@ -234,7 +237,7 @@
             "from": "07/2021",
             "to": "01/2022",
             "bullets": [
-              "Verantwortung / Pflege eine Linux CNC Steuerung (C++)",
+              "Verantwortung / Pflege einer Linux CNC Steuerung (C++)",
               "Portierung von Legacy Code von VxWorks auf Linux",
               "Verantwortung / Pflege der OS Cross-Toolchain",
               "Entwicklung von CodeSys Komponenten (SPS & C++)"

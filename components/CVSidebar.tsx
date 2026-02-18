@@ -13,6 +13,10 @@ export interface CVSidebarProps {
     socials?: Social[]
     skillsTitle?: string
     skillsByCategory?: CategorizedSkills
+    printProfile?: {
+        title: string
+        text: string
+    }
     className?: string
 }
 
@@ -23,6 +27,7 @@ export function CVSidebar({
     socials = [],
     skillsTitle = "Skills",
     skillsByCategory = { language: [], techStack: [], devops: [] },
+    printProfile,
     className = "",
 }: CVSidebarProps) {
     const hasSkills =
@@ -39,14 +44,22 @@ export function CVSidebar({
                     imageSrc={imageSrc}
                     socials={socials}
                 />
+
+                {printProfile && (
+                    <div className="hidden print:block mt-8 pt-8 border-t border-border">
+                        <h3 className="section-title text-center">{printProfile.title}</h3>
+                        <p className="text-body-sm leading-relaxed text-center">{printProfile.text}</p>
+                    </div>
+                )}
                 
                 {/* Additional sidebar content can go here */}
                 <div className="mt-8 pt-8 border-t border-border">
-                    <h3 className="section-title text-center">{skillsTitle}</h3>
-                    {hasSkills && (
-                        <div className="mt-4 space-y-6">
+                    <div className="print-skill-block">
+                        <h3 className="section-title text-center print-avoid-break-after">{skillsTitle}</h3>
+                        {hasSkills && (
+                            <div className="mt-4 space-y-6 print-skill-categories print:space-y-0 print:grid print:grid-cols-3 print:gap-4">
                             {skillsByCategory.language.length > 0 && (
-                                <div className="pt-1">
+                                <div className="pt-1 print:pt-0 print-keep-together">
                                     <p className="text-caption text-center mb-3">Languages</p>
                                     <div className="flex flex-wrap justify-center gap-2">
                                         {skillsByCategory.language.map((skill) => (
@@ -58,7 +71,7 @@ export function CVSidebar({
                                 </div>
                             )}
                             {skillsByCategory.techStack.length > 0 && (
-                                <div className="pt-4 border-t border-border">
+                                <div className="pt-4 border-t border-border print:pt-0 print:border-t-0 print-keep-together">
                                     <p className="text-caption text-center mb-3">Stacks & Frameworks</p>
                                     <div className="flex flex-wrap justify-center gap-2">
                                         {skillsByCategory.techStack.map((skill) => (
@@ -70,7 +83,7 @@ export function CVSidebar({
                                 </div>
                             )}
                             {skillsByCategory.devops.length > 0 && (
-                                <div className="pt-4 border-t border-border">
+                                <div className="pt-4 border-t border-border print:pt-0 print:border-t-0 print-keep-together">
                                     <p className="text-caption text-center mb-3">Devops & Systems</p>
                                     <div className="flex flex-wrap justify-center gap-2">
                                         {skillsByCategory.devops.map((skill) => (
@@ -81,8 +94,9 @@ export function CVSidebar({
                                     </div>
                                 </div>
                             )}
-                        </div>
-                    )}
+                            </div>
+                        )}
+                    </div>
                 </div>
             </div>
         </aside>
