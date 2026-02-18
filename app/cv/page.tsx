@@ -3,6 +3,38 @@ import { CVSidebar } from "@/components/CVSidebar";
 import type { Social } from "@/components/ui";
 import { getSiteContent } from "@/lib/content";
 
+function prioritizeStationSkills(
+  sections: Array<{ stations: Array<{ skills: string[] }> }>
+): string[] {
+  const counts = new Map<string, { count: number; firstSeen: number }>();
+  let index = 0;
+
+  for (const section of sections) {
+    for (const station of section.stations) {
+      for (const rawSkill of station.skills) {
+        const skill = rawSkill.trim();
+        if (!skill) continue;
+
+        const current = counts.get(skill);
+        if (current) {
+          current.count += 1;
+        } else {
+          counts.set(skill, { count: 1, firstSeen: index });
+          index += 1;
+        }
+      }
+    }
+  }
+
+  return [...counts.entries()]
+    .sort((a, b) => {
+      if (b[1].count !== a[1].count) return b[1].count - a[1].count;
+      if (a[1].firstSeen !== b[1].firstSeen) return a[1].firstSeen - b[1].firstSeen;
+      return a[0].localeCompare(b[0]);
+    })
+    .map(([skill]) => skill);
+}
+
 export default async function CVPage() {
   const content = await getSiteContent();
 
@@ -11,6 +43,7 @@ export default async function CVPage() {
     href: social.href,
     label: social.label,
   }));
+  const prioritizedSkills = prioritizeStationSkills(content.cv.sections);
 
   return (
     <div className="card-lg overflow-hidden">
@@ -21,6 +54,7 @@ export default async function CVPage() {
           imageSrc={content.cv.sidebar.imageSrc}
           socials={socials}
           skillsTitle={content.cv.sidebar.skillsTitle}
+          skills={prioritizedSkills}
           className="rounded-t-2xl"
         />
       </div>
@@ -44,6 +78,7 @@ export default async function CVPage() {
             imageSrc={content.cv.sidebar.imageSrc}
             socials={socials}
             skillsTitle={content.cv.sidebar.skillsTitle}
+            skills={prioritizedSkills}
             className="rounded-r-2xl h-full"
           />
         </div>

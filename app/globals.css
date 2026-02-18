@@ -368,10 +368,14 @@ ul li::marker {
 
 /* Sticky Sidebar */
 .sticky-sidebar {
-  position: sticky;
-  top: 0;
-  height: 100vh;
-  overflow-y: auto;
+  position: static;
+}
+
+@media (min-width: 768px) {
+  .sticky-sidebar {
+    position: sticky;
+    top: 5.5rem;
+  }
 }
 
 /* Focus States */
@@ -379,4 +383,3 @@ ul li::marker {
   outline: none;
   box-shadow: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-accent);
 }
-
