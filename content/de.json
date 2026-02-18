@@ -36,7 +36,7 @@
     "heroGreeting": "Willkommen",
     "heroHeadlinePrefix": "Hallo, ich bin",
     "heroName": "Till Ziegler",
-    "heroSummary": "Softwareentwickler mit Leidenschaft für sauberen Code und elegante Lösungen. Ich bringe komplexe Probleme auf den Punkt und entwickle Front- und Backendanwendungen, die nicht nur funktionieren, sondern begeistern.",
+    "heroSummary": "Ob Web3 Smart Contracts, ganze Blockchain Plattformen, moderne Webanwendungen oder eingebettete Systeme (nicht nur Toaster!) - ich bringe vielfältige Erfahrung und Leidenschaft für Softwareentwicklung mit - und immer eine ganze Portion Neugier auf die neuesten Tech-Trends - Ohne jedoch den Fokus zu verlieren auf das, was sich langfristig bewährt. Sie haben ein spannendes Projekt oder möchten einfach nur quatschen? Kontaktieren Sie mich gerne!",
     "ctas": {
       "projects": "Projekte ansehen",
       "contact": "Kontakt aufnehmen",
@@ -45,9 +45,9 @@
     "about": {
       "title": "Über mich",
       "backgroundTitle": "Hintergrund",
-      "backgroundBody": "Mit einem Master in Physik erworben an der Humboldt Universität zu Berlin bringe ich analytisches Denken und eine wissenschaftliche Methodik in das Softwareengineering ein. Mein Weg führte mich von der computergestützten theoretischen Physik über eingebettete Hard- und Softwaresysteme zur Fullstack Praxis des Web2 und Web3.",
+      "backgroundBody": "Mit einem Master in Physik erworben an der Humboldt Universität zu Berlin bringe ich analytisches Denken und eine wissenschaftliche Methodik in das Softwareengineering ein. Mein spannender Weg führte mich zunächst von der computergestützten theoretischen Physik über eingebettete Hard- und Softwaresysteme zur Fullstack Praxis des Web2 und Web3.",
       "focusTitle": "Schwerpunkte",
-      "focusBody": "Ich spezialisiere mich auf moderne Webtechnologien und Web3-Entwicklung, mit besonderem Fokus auf React, TypeScript, Node.js und Smart-Contract-nahe Architekturen. Saubere Architektur, testbarer Code und benutzerfreundliche Interfaces sind meine Leidenschaft."
+      "focusBody": "Ich spezialisiere mich auf moderne Webtechnologien und Web3-Entwicklung, mit besonderem Fokus auf React, TypeScript, Node.js sowie Smart-Contract-nahe Architekturen. Saubere Architektur, testbarer Code und benutzerfreundliche Interfaces sind meine Leidenschaft."
     },
     "technologiesTitle": "Technologien",
     "profileImageSrc": "/till.png"
@@ -57,7 +57,7 @@
     "printButtonLabel": "CV drucken",
     "profile": {
       "title": "Profil",
-      "text": "Vielseitiger Softwareentwickler mit Hintergrund in Physik und einem starken Fokus auf moderne Web- und Backend-Technologien. Ich verbinde analytisches Denken mit pragmatischer Umsetzung, um komplexe Anforderungen in robuste, wartbare und benutzerfreundliche Lösungen zu überführen. Besonders wichtig sind mir saubere Architektur, klare Kommunikation im Team und die kontinuierliche Verbesserung von Entwicklungsprozessen."
+      "text": "Vielseitiger Softwareentwickler mit Hintergrund in Physik und einem Fokus auf moderne Web- und Backend-Technologien - zuletzt insbesondere Web3-Entwicklung im Cosmos- oder EVM-Ökosystem. Ich verbinde analytisches Denken mit pragmatischer Umsetzung, um komplexe Anforderungen in robuste, wartbare und benutzerfreundliche Lösungen zu überführen. Besonders wichtig sind mir saubere Architektur, klare Kommunikation im Team und die kontinuierliche Verbesserung von Entwicklungsprozessen."
     },
     "sidebar": {
       "name": "Till Ziegler",

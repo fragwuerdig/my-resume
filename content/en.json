@@ -36,7 +36,7 @@
     "heroGreeting": "Welcome",
     "heroHeadlinePrefix": "Hi, I am",
     "heroName": "Till Ziegler",
-    "heroSummary": "Software engineer with a passion for clean code and elegant solutions. I reduce complex problems to their core and build front-end and back-end applications that do not just work, but stand out.",
+    "heroSummary": "Whether it's Web3 smart contracts, full blockchain platforms, modern web applications, or embedded systems (not just toasters), I bring broad experience and real passion for software engineering. I stay curious about emerging tech trends without losing sight of what proves reliable in the long run. If you have an exciting project or simply want to connect, feel free to reach out.",
     "ctas": {
       "projects": "View projects",
       "contact": "Get in touch",
@@ -57,7 +57,7 @@
     "printButtonLabel": "Print CV",
     "profile": {
       "title": "Profile",
-      "text": "Versatile software engineer with a background in physics and a strong focus on modern web and backend technologies. I combine analytical thinking with pragmatic execution to turn complex requirements into robust, maintainable, and user-friendly solutions. Clean architecture, clear team communication, and continuous improvement of engineering processes are core to how I work."
+      "text": "Versatile software engineer with a background in physics and a focus on modern web and backend technologies, most recently with strong emphasis on Web3 development in the Cosmos and EVM ecosystems. I combine analytical thinking with pragmatic execution to turn complex requirements into robust, maintainable, and user-friendly solutions. Clean architecture, clear team communication, and continuous improvement of engineering processes are central to how I work."
     },
     "sidebar": {
       "name": "Till Ziegler",
