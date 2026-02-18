@@ -1,19 +1,22 @@
 import Image from "next/image";
 import { Button, DownloadCVButton } from "@/components/ui";
 import { getSiteContent } from "@/lib/content";
+import { deriveTopCvSkills } from "@/lib/cvSkills";
 
 export default async function Home() {
-  const hasProfileImage = false;
   const content = await getSiteContent();
+  const derivedSkills = deriveTopCvSkills(content.cv.sections);
+  const homepageSkills = derivedSkills.length > 0 ? derivedSkills : (content.home.skills ?? []);
+  const profileImageSrc = content.home.profileImageSrc ?? content.cv.sidebar.imageSrc;
 
   return (
     <div className="card-lg">
       <section className="px-6 py-12 md:px-12 md:py-20">
         <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
           <div className="relative w-40 h-40 md:w-56 md:h-56 shrink-0">
-            {hasProfileImage ? (
+            {profileImageSrc ? (
               <Image
-                src="/profile.jpg"
+                src={profileImageSrc}
                 alt={content.home.heroName}
                 fill
                 className="profile-image"
@@ -65,7 +68,7 @@ export default async function Home() {
       <section className="px-6 py-12 md:px-12 border-t border-border bg-surface-alt rounded-b-2xl">
         <h2 className="section-title">{content.home.technologiesTitle}</h2>
         <div className="flex flex-wrap gap-3">
-          {content.home.skills.map((skill) => (
+          {homepageSkills.map((skill) => (
             <span key={skill} className="badge">
               {skill}
             </span>

@@ -27,7 +27,7 @@
         },
         {
           "href": "/datenschutz",
-          "label": "Privacy"
+          "label": "Privacy Policy"
         }
       ]
     }
@@ -35,99 +35,245 @@
   "home": {
     "heroGreeting": "Welcome",
     "heroHeadlinePrefix": "Hi, I am",
-    "heroName": "Till",
-    "heroSummary": "Software engineer with a passion for clean code and elegant solutions. I simplify complex problems and build applications that do not just work, but stand out.",
+    "heroName": "Till Ziegler",
+    "heroSummary": "Software engineer with a passion for clean code and elegant solutions. I reduce complex problems to their core and build front-end and back-end applications that do not just work, but stand out.",
     "ctas": {
       "projects": "View projects",
       "contact": "Get in touch",
-      "cvDownload": "Download resume"
+      "cvDownload": "Print CV"
     },
     "about": {
       "title": "About me",
       "backgroundTitle": "Background",
-      "backgroundBody": "With a Master's degree in Physics from Humboldt University of Berlin, I bring analytical thinking and scientific methodology into software engineering. My path led from theoretical physics to practical product development.",
+      "backgroundBody": "With a Master's degree in Physics from Humboldt University of Berlin, I bring analytical thinking and scientific methodology into software engineering. My path led from computational theoretical physics to embedded hardware and software systems, and further into full-stack Web2 and Web3 development.",
       "focusTitle": "Focus areas",
-      "focusBody": "I specialize in modern web technologies, with a strong focus on React, TypeScript, and Node.js. Clean architecture, testable code, and user-friendly interfaces are central to how I work."
+      "focusBody": "I specialize in modern web technologies and Web3 development, with a strong focus on React, TypeScript, Node.js, and smart-contract-oriented architectures. Clean architecture, testable code, and user-friendly interfaces are central to how I work."
     },
     "technologiesTitle": "Technologies",
-    "skills": [
-      "TypeScript",
-      "React",
-      "Next.js",
-      "Node.js",
-      "Python",
-      "PostgreSQL",
-      "Docker",
-      "Git"
-    ]
+    "profileImageSrc": "/till.png"
   },
   "cv": {
-    "presentLabel": "today",
+    "presentLabel": "present",
     "printButtonLabel": "Print CV",
     "profile": {
       "title": "Profile",
-      "text": "Versatile software engineer with a background in physics and a strong focus on modern web and backend technologies. I combine analytical thinking with pragmatic execution to turn complex requirements into robust, maintainable, and user-friendly solutions. Clean architecture, clear communication, and continuous improvement of engineering workflows are central to how I work."
+      "text": "Versatile software engineer with a background in physics and a strong focus on modern web and backend technologies. I combine analytical thinking with pragmatic execution to turn complex requirements into robust, maintainable, and user-friendly solutions. Clean architecture, clear team communication, and continuous improvement of engineering processes are core to how I work."
     },
     "sidebar": {
-      "name": "Till Mustermann",
+      "name": "Till Ziegler",
       "title": "Software Engineer",
       "skillsTitle": "Skills",
-      "socials": [
-        {
-          "type": "github",
-          "href": "https://github.com/till"
-        },
-        {
-          "type": "linkedin",
-          "href": "https://linkedin.com/in/till"
-        },
-        {
-          "type": "x",
-          "href": "https://x.com/till"
-        },
-        {
-          "type": "telegram",
-          "href": "https://t.me/till"
-        },
-        {
-          "type": "email",
-          "href": "mailto:till@example.com"
-        }
-      ]
+      "imageSrc": "/till.png"
     },
     "sections": [
       {
         "title": "Experience",
         "stations": [
           {
-            "title": "Lorem Ipsum",
-            "where": "Lorem",
-            "from": "06/2020",
-            "to": "09/2020",
+            "title": "Full-Stack Web2 Engineer",
+            "where": "OneCrypto",
+            "from": "09/2025",
             "bullets": [
-              "did this",
-              "did that",
-              "delivered results"
+              "Freelance project and technical support",
+              "Full-stack Web2 application for crypto education",
+              "CDN setup and management via Cloudflare",
+              "Hosting of Next.js and PostgreSQL backend (non-Vercel)"
             ],
             "skills": [
-              "framework: TypeScript",
+              "language: TypeScript",
               "framework: React",
-              "framework: Teamwork"
+              "framework: Next.js",
+              "devops: CDN",
+              "devops: PostgreSQL",
+              "framework: Tailwind CSS",
+              "devops: Git",
+              "devops: Docker"
             ]
           },
           {
-            "title": "Lorem Ipsum",
-            "where": "Lorem",
-            "from": "09/2020",
+            "title": "Full-Stack Web3 Engineer",
+            "where": "BruteMove!",
+            "from": "07/2025",
             "bullets": [
-              "did this",
-              "did that",
-              "delivered results"
+              "Freelance full-stack Web3 chess project",
+              "Memory-optimized chess engine library LibBruteMove (Rust)",
+              "BruteMove core smart contracts (Rust / CosmWasm)",
+              "BruteMove web application (React + Tailwind CSS)",
+              "Hosting via AWS Amplify"
             ],
             "skills": [
-              "framework: TypeScript",
+              "language: TypeScript",
               "framework: React",
-              "framework: Teamwork"
+              "framework: Tailwind CSS",
+              "framework: CosmWasm",
+              "language: Rust",
+              "devops: Amplify",
+              "devops: Git",
+              "devops: Docker"
+            ]
+          },
+          {
+            "title": "Full-Stack Web2 / Web3 Engineer",
+            "where": "Juris Protocol",
+            "from": "12/2024",
+            "bullets": [
+              "Freelance project and technical support",
+              "Core Web3 lending and borrowing smart contracts",
+              "Off-chain automation and indexing services",
+              "Front-end development of the user-facing web application"
+            ],
+            "skills": [
+              "language: TypeScript",
+              "framework: React",
+              "framework: Next.js",
+              "framework: Tailwind CSS",
+              "framework: CosmWasm",
+              "language: Rust"
+            ]
+          },
+          {
+            "title": "Full-Stack Web3 Engineer",
+            "where": "Vector Smart Chain",
+            "from": "01/2024",
+            "bullets": [
+              "Freelance project and technical support",
+              "Implementation of an EVM-compatible blockchain",
+              "Infrastructure based on Cosmos SDK and CometBFT",
+              "ETH <-> VSC token bridge (full-stack)"
+            ],
+            "skills": [
+              "language: Golang",
+              "framework: Cosmos-SDK",
+              "framework: EVM",
+              "framework: React",
+              "framework: Node.js",
+              "language: Solidity",
+              "language: TypeScript",
+              "framework: Tailwind CSS"
+            ]
+          },
+          {
+            "title": "Web3 Backend Engineer",
+            "where": "CW20 Taxed",
+            "from": "08/2023",
+            "bullets": [
+              "Freelance project and technical support",
+              "CW20 token contract with configurable tax logic",
+              "Highly configurable taxable implementation"
+            ],
+            "skills": [
+              "framework: CosmWasm",
+              "language: Rust"
+            ]
+          },
+          {
+            "title": "Web3 Backend Engineer",
+            "where": "Terra Classic",
+            "from": "01/2022",
+            "bullets": [
+              "Volunteer contribution within the Terra Classic ecosystem",
+              "Work in a decentralized, community-driven environment",
+              "Development, testing, and deployment of the dyncomm SDK module",
+              "Maintenance and upgrades of the Terra Classic technology stack",
+              "Peer review of open-source contributions and bug fixes"
+            ],
+            "skills": [
+              "language: Golang",
+              "framework: Cosmos-SDK"
+            ]
+          },
+          {
+            "title": "Embedded Linux Software Engineer",
+            "where": "Trumpf Laser GmbH, Berlin & Schramberg",
+            "from": "01/2022",
+            "to": "01/2024",
+            "bullets": [
+              "Contributed to a Linux-based real-time laser control system (C++)",
+              "Worked in a Scrum environment",
+              "Developed and maintained .NET Visual Studio IDE plugins"
+            ],
+            "skills": [
+              "language: C / C++",
+              "devops: Linux",
+              "framework: .Net",
+              "devops: Visual Studio",
+              "language: C#"
+            ]
+          },
+          {
+            "title": "Embedded Linux Software Engineer",
+            "where": "Schleicher Technology Germany, Berlin",
+            "from": "07/2021",
+            "to": "01/2022",
+            "bullets": [
+              "Owned and maintained a Linux CNC control system (C++)",
+              "Ported legacy code from VxWorks to Linux",
+              "Owned and maintained the OS cross-toolchain",
+              "Developed CodeSys components (PLC and C++)"
+            ],
+            "skills": [
+              "language: TypeScript",
+              "framework: React"
+            ]
+          },
+          {
+            "title": "Embedded Linux Software Engineer",
+            "where": "MCS Micronic Computer Systeme GmbH, Berlin",
+            "from": "06/2019",
+            "to": "07/2021",
+            "bullets": [
+              "Owned and maintained cross-toolchains (Buildroot, Yocto)",
+              "Implemented ISO 15118 and IEC 61851 charging station software",
+              "Developed applications with real-time constraints (FreeRTOS)",
+              "Worked on ESP32, STM32, and NXP i.MX based projects",
+              "Developed Linux kernel modules (C)"
+            ],
+            "skills": [
+              "language: C / C++",
+              "language: Python",
+              "devops: Linux",
+              "devops: Buildroot",
+              "devops: Yocto",
+              "devops: FreeRTOS",
+              "framework: Linux Kernel"
+            ]
+          },
+          {
+            "title": "Research Associate",
+            "where": "Gesellschaft fuer Angewandte Informatik e.V., Berlin",
+            "from": "06/2018",
+            "to": "06/2019",
+            "bullets": [
+              "Implemented signal processing algorithms (Matlab)",
+              "Developed utility and front-end tooling software (C++ / Qt5)"
+            ],
+            "skills": [
+              "language: Matlab",
+              "language: C / C++",
+              "framework: Qt5"
+            ]
+          },
+          {
+            "title": "Working Student (Software Development)",
+            "where": "Siemens AG (Sector Mobility), Berlin",
+            "from": "04/2015",
+            "to": "09/2015",
+            "bullets": [],
+            "skills": [
+              "devops: Linux",
+              "devops: Apache2",
+              "devops: Nginx",
+              "devops: Bash"
+            ]
+          },
+          {
+            "title": "Materials Tester",
+            "where": "Siemens AG (Sector Energy), Berlin",
+            "from": "07/2009",
+            "to": "10/2012",
+            "bullets": [],
+            "skills": [
+              "framework: QA/QC"
             ]
           }
         ]
@@ -136,95 +282,44 @@
         "title": "Education",
         "stations": [
           {
-            "title": "Master of Science Physics",
+            "title": "Master of Science in Physics",
             "where": "Humboldt University of Berlin",
             "from": "05/2016",
             "to": "05/2018",
             "bullets": [
               "Thesis in density functional theory",
-              "Grade 1.4"
+              "Final grade: 1.4"
             ],
-            "skills": [
-              "framework: Research",
-              "framework: Data Analysis",
-              "framework: Scientific Writing"
-            ]
+            "skills": []
           },
           {
-            "title": "Bachelor of Science Physics",
+            "title": "Bachelor of Science in Physics",
             "where": "Humboldt University of Berlin",
             "from": "09/2012",
             "to": "05/2016",
             "bullets": [
               "Thesis in statistical systems",
-              "Grade 1.7"
+              "Final grade: 1.7"
             ],
-            "skills": [
-              "framework: Research",
-              "framework: Data Analysis",
-              "framework: Scientific Writing"
-            ]
+            "skills": []
           },
           {
-            "title": "Materials Tester Apprenticeship",
+            "title": "Apprenticeship as Materials Tester",
             "where": "Siemens AG, Berlin",
             "from": "09/2006",
             "to": "10/2009",
             "bullets": [
               "Specialization in metal technology"
             ],
-            "skills": [
-              "framework: Research",
-              "framework: Scientific Writing",
-              "framework: Data Analysis"
-            ]
+            "skills": []
           },
           {
-            "title": "High school diploma",
+            "title": "Abitur (German High School Diploma)",
             "where": "Berlin",
             "from": "2003",
             "to": "2006",
             "bullets": [],
-            "skills": [
-              "language: Mathematics",
-              "language: Physics"
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Further training",
-        "stations": [
-          {
-            "title": "Lorem Ipsum",
-            "where": "Lorem",
-            "from": "06/2020",
-            "to": "09/2020",
-            "bullets": [
-              "did this",
-              "did that",
-              "delivered results"
-            ],
-            "skills": [
-              "framework: Learning",
-              "framework: Self-Study",
-              "framework: Problem Solving"
-            ]
-          },
-          {
-            "title": "Lorem Ipsum",
-            "where": "Lorem",
-            "from": "09/2020",
-            "bullets": [
-              "did this",
-              "did that",
-              "delivered results"
-            ],
-            "skills": [
-              "framework: Learning",
-              "framework: Self-Study",
-              "framework: Problem Solving"
-            ]
+            "skills": []
           }
         ]
       }
@@ -232,52 +327,82 @@
   },
   "projects": {
     "title": "Projects",
-    "intro": "A selection of my projects. From small experiments to larger applications, this is what I have been building.",
+    "intro": "A selection of projects I have worked on. From small experiments to larger applications, this showcases what I have been building.",
     "codeLabel": "Code",
-    "liveDemoLabel": "Live demo",
+    "liveDemoLabel": "Live Demo",
     "moreProjectsText": "You can find more projects on GitHub",
     "moreProjectsLabel": "All projects on GitHub",
-    "moreProjectsUrl": "https://github.com/till",
     "projects": [
       {
-        "title": "Portfolio Website",
-        "description": "Personal portfolio website built with Next.js, TypeScript, and Tailwind CSS. Responsive layout with dark mode support.",
+        "title": "My Personal Website",
+        "description": "Personal portfolio website built with Next.js, TypeScript, and Tailwind CSS. Responsive design with dark mode and localization support.",
         "tags": [
           "Next.js",
           "TypeScript",
           "Tailwind CSS"
         ],
-        "githubUrl": "https://github.com/till/portfolio",
-        "liveUrl": "https://till.dev"
+        "githubUrl": "https://github.com/fragwuerdig/resume",
+        "liveUrl": "https://luncgoblins.com",
+        "imageUrl": "/showcase-portfolio.png"
       },
       {
-        "title": "Data Analysis Tool",
-        "description": "Web-based tool for visualizing and analyzing scientific datasets. Built during my time at university.",
+        "title": "BruteMove!",
+        "description": "A decentralized Web3 chess game with a smart-contract backend and a React frontend.",
         "tags": [
-          "Python",
-          "React",
-          "D3.js",
-          "FastAPI"
+          "CosmWasm",
+          "React"
         ],
-        "githubUrl": "https://github.com/till/data-analyzer"
+        "githubUrl": "https://github.com/till/brutemove-ui",
+        "liveUrl": "https://brutemove.net",
+        "imageUrl": "/showcase-brutemove.png"
       },
       {
-        "title": "Task Management App",
-        "description": "Productivity app with kanban boards, time tracking, and team collaboration. Mobile-first design with PWA support.",
+        "title": "Juris Protocol",
+        "description": "A Web3 lending and borrowing protocol powered by CosmWasm smart contracts with a React frontend.",
         "tags": [
+          "CosmWasm",
           "React",
-          "Node.js",
-          "PostgreSQL",
-          "Socket.io"
+          "Next.js"
         ],
-        "githubUrl": "https://github.com/till/taskflow",
-        "liveUrl": "https://taskflow.example.com"
+        "liveUrl": "https://jurisprotocol.com",
+        "imageUrl": "/showcase-juris.png"
+      },
+      {
+        "title": "Vector Smart Chain",
+        "description": "Core protocol work for an EVM-compatible blockchain built on Cosmos SDK and Cosmos EVM.",
+        "tags": [
+          "Cosmos-SDK",
+          "EVM",
+          "CometBFT"
+        ],
+        "liveUrl": "https://dashboard.vscblockchain.org",
+        "imageUrl": "/showcase-vsc.png"
+      },
+      {
+        "title": "CW20 Taxed",
+        "description": "A CW20 token contract with configurable tax logic for the Cosmos ecosystem.",
+        "tags": [
+          "CosmWasm",
+          "Rust"
+        ],
+        "githubUrl": "https://github.com/fragwuerdig/cw20-taxed",
+        "imageUrl": "/cosmwasm.png"
+      },
+      {
+        "title": "Terra Classic Dyncomm Module",
+        "description": "An SDK module enabling dynamic validator commission in the Terra Classic ecosystem.",
+        "tags": [
+          "Cosmos-SDK",
+          "Golang"
+        ],
+        "githubUrl": "https://github.com/classic-terra/core",
+        "imageUrl": "/terra-classic-logo.png"
       }
     ]
   },
   "contact": {
     "title": "Contact",
-    "intro": "Do you have questions or want to collaborate? Fill out the form or contact me directly.",
+    "intro": "Do you have questions or are you interested in working together? Fill out the form or reach out directly.",
     "form": {
       "nameLabel": "Name",
       "namePlaceholder": "Your name",
@@ -290,26 +415,39 @@
       "submitLabel": "Send message"
     },
     "directContactTitle": "Direct contact",
-    "directLinks": [
-      {
-        "type": "email",
-        "href": "mailto:till@example.com",
-        "label": "till@example.com"
-      },
-      {
-        "type": "github",
-        "href": "https://github.com/till",
-        "label": "github.com/till"
-      },
-      {
-        "type": "linkedin",
-        "href": "https://linkedin.com/in/till",
-        "label": "linkedin.com/in/till"
-      }
-    ],
     "locationTitle": "Location",
     "location": "Berlin, Germany",
     "availabilityTitle": "Availability",
-    "availabilityBody": "Currently open to new projects and collaborations. I usually reply within 24 hours."
+    "availabilityBody": "Currently open to new projects and collaborations. I usually respond within 24 hours."
+  },
+  "shared": {
+    "socials": [
+      {
+        "type": "github",
+        "href": "https://github.com/fragwuerdig",
+        "label": "github.com/fragwuerdig",
+        "showInCv": true,
+        "showInContact": true
+      },
+      {
+        "type": "linkedin",
+        "href": "https://www.linkedin.com/in/till-ziegler-751368150/",
+        "label": "linkedin.com/in/till-ziegler-751368150",
+        "showInCv": true,
+        "showInContact": true
+      },
+      {
+        "type": "x",
+        "href": "https://x.com/frag_dude",
+        "showInCv": true,
+        "showInContact": false
+      },
+      {
+        "type": "telegram",
+        "href": "https://t.me/LuncGoblins",
+        "showInCv": true,
+        "showInContact": false
+      }
+    ]
   }
 }

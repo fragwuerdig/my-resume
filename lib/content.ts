@@ -5,6 +5,15 @@ import { getCurrentLocale, type Locale } from "@/lib/i18n";
 export type SocialType = "github" | "x" | "telegram" | "linkedin" | "email";
 
 export interface SiteContent {
+  shared: {
+    socials: Array<{
+      type: SocialType;
+      href: string;
+      label?: string;
+      showInCv?: boolean;
+      showInContact?: boolean;
+    }>;
+  };
   layout: {
     navLinks: Array<{ href: string; display: string }>;
     footer: {
@@ -16,6 +25,7 @@ export interface SiteContent {
     heroGreeting: string;
     heroHeadlinePrefix: string;
     heroName: string;
+    profileImageSrc?: string;
     heroSummary: string;
     ctas: {
       projects: string;
@@ -30,7 +40,7 @@ export interface SiteContent {
       focusBody: string;
     };
     technologiesTitle: string;
-    skills: string[];
+    skills?: string[];
   };
   cv: {
     presentLabel: string;
@@ -44,11 +54,6 @@ export interface SiteContent {
       title: string;
       imageSrc?: string;
       skillsTitle: string;
-      socials: Array<{
-        type: SocialType;
-        href: string;
-        label?: string;
-      }>;
     };
     sections: Array<{
       title: string;
@@ -69,7 +74,6 @@ export interface SiteContent {
     liveDemoLabel: string;
     moreProjectsText: string;
     moreProjectsLabel: string;
-    moreProjectsUrl: string;
     projects: Array<{
       title: string;
       description: string;
@@ -94,11 +98,6 @@ export interface SiteContent {
       submitLabel: string;
     };
     directContactTitle: string;
-    directLinks: Array<{
-      type: "email" | "github" | "linkedin";
-      href: string;
-      label: string;
-    }>;
     locationTitle: string;
     location: string;
     availabilityTitle: string;
@@ -108,10 +107,70 @@ export interface SiteContent {
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
 
+type LegacyContent = SiteContent & {
+  shared?: SiteContent["shared"];
+  cv?: SiteContent["cv"] & {
+    sidebar?: SiteContent["cv"]["sidebar"] & {
+      socials?: Array<{ type: SocialType; href: string; label?: string }>;
+    };
+  };
+  contact?: SiteContent["contact"] & {
+    directLinks?: Array<{ type: SocialType; href: string; label?: string }>;
+  };
+};
+
+function normalizeSharedSocials(content: LegacyContent): SiteContent {
+  if (content.shared?.socials) {
+    return content as SiteContent;
+  }
+
+  const socials = new Map<string, { type: SocialType; href: string; label?: string; showInCv?: boolean; showInContact?: boolean }>();
+  const cvSocials = content.cv?.sidebar?.socials ?? [];
+  const contactSocials = content.contact?.directLinks ?? [];
+
+  for (const social of cvSocials) {
+    if (!social?.type || !social?.href || social.type === "email") continue;
+    socials.set(social.type, {
+      type: social.type,
+      href: social.href,
+      label: social.label,
+      showInCv: true,
+      showInContact: false,
+    });
+  }
+
+  for (const social of contactSocials) {
+    if (!social?.type || !social?.href || social.type === "email") continue;
+    const existing = socials.get(social.type);
+    if (existing) {
+      existing.href = existing.href || social.href;
+      existing.label = existing.label || social.label;
+      existing.showInContact = true;
+      continue;
+    }
+
+    socials.set(social.type, {
+      type: social.type,
+      href: social.href,
+      label: social.label,
+      showInCv: false,
+      showInContact: true,
+    });
+  }
+
+  return {
+    ...content,
+    shared: {
+      socials: [...socials.values()],
+    },
+  } as SiteContent;
+}
+
 async function loadContentFile(locale: Locale): Promise<SiteContent> {
   const file = path.join(CONTENT_DIR, `${locale}.json`);
   const raw = await fs.readFile(file, "utf-8");
-  return JSON.parse(raw) as SiteContent;
+  const parsed = JSON.parse(raw) as LegacyContent;
+  return normalizeSharedSocials(parsed);
 }
 
 export async function getSiteContent(locale?: Locale): Promise<SiteContent> {

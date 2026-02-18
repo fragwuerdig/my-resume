@@ -47,19 +47,10 @@
       "backgroundTitle": "Hintergrund",
       "backgroundBody": "Mit einem Master in Physik erworben an der Humboldt Universität zu Berlin bringe ich analytisches Denken und eine wissenschaftliche Methodik in das Softwareengineering ein. Mein Weg führte mich von der computergestützten theoretischen Physik über eingebettete Hard- und Softwaresysteme zur Fullstack Praxis des Web2 und Web3.",
       "focusTitle": "Schwerpunkte",
-      "focusBody": "Ich spezialisiere mich auf moderne Webtechnologien, mit besonderem Fokus auf React, TypeScript und Node.js. Saubere Architektur, testbarer Code und benutzerfreundliche Interfaces sind meine Leidenschaft."
+      "focusBody": "Ich spezialisiere mich auf moderne Webtechnologien und Web3-Entwicklung, mit besonderem Fokus auf React, TypeScript, Node.js und Smart-Contract-nahe Architekturen. Saubere Architektur, testbarer Code und benutzerfreundliche Interfaces sind meine Leidenschaft."
     },
     "technologiesTitle": "Technologien",
-    "skills": [
-      "TypeScript",
-      "React",
-      "Next.js",
-      "Node.js",
-      "Python",
-      "PostgreSQL",
-      "Docker",
-      "Git"
-    ]
+    "profileImageSrc": "/till.png"
   },
   "cv": {
     "presentLabel": "heute",
@@ -72,28 +63,7 @@
       "name": "Till Ziegler",
       "title": "Softwareentwickler",
       "skillsTitle": "Skills",
-      "socials": [
-        {
-          "type": "github",
-          "href": "https://github.com/fragwuerdig"
-        },
-        {
-          "type": "linkedin",
-          "href": "https://www.linkedin.com/in/till-ziegler-751368150/"
-        },
-        {
-          "type": "x",
-          "href": "https://x.com/frag_dude"
-        },
-        {
-          "type": "telegram",
-          "href": "https://t.me/LuncGoblins"
-        },
-        {
-          "type": "email",
-          "href": "mailto:help@luncgoblins.com.com"
-        }
-      ]
+      "imageSrc": "/till.png"
     },
     "sections": [
       {
@@ -118,7 +88,6 @@
               "framework: Tailwind CSS",
               "devops: Git",
               "devops: Docker"
-
             ]
           },
           {
@@ -358,46 +327,76 @@
   },
   "projects": {
     "title": "Projekte",
-    "intro": "Eine Auswahl meiner Projekte. Von kleinen Experimenten bis zu größeren Anwendungen - hier zeige ich, woran ich gearbeitet habe.",
+    "intro": "Eine Auswahl von Projekten, die ich betreut habe. Von kleinen Experimenten bis zu größeren Anwendungen - hier zeige ich, woran ich gearbeitet habe.",
     "codeLabel": "Code",
     "liveDemoLabel": "Live Demo",
     "moreProjectsText": "Weitere Projekte finden Sie auf GitHub",
     "moreProjectsLabel": "Alle Projekte auf GitHub",
-    "moreProjectsUrl": "https://github.com/till",
     "projects": [
       {
-        "title": "Portfolio Website",
-        "description": "Persönliche Portfolio-Website erstellt mit Next.js, TypeScript und Tailwind CSS. Responsive Design mit Dark Mode Unterstützung.",
+        "title": "My Personal Website",
+        "description": "Persönliche Portfolio-Website erstellt mit Next.js, TypeScript und Tailwind CSS. Responsive Design mit Dark Mode und Übersetzungsunterstützung.",
         "tags": [
           "Next.js",
           "TypeScript",
           "Tailwind CSS"
         ],
-        "githubUrl": "https://github.com/till/portfolio",
-        "liveUrl": "https://till.dev"
+        "githubUrl": "https://github.com/fragwuerdig/resume",
+        "liveUrl": "https://luncgoblins.com",
+        "imageUrl": "/showcase-portfolio.png"
       },
       {
-        "title": "Datenanalyse Tool",
-        "description": "Web-basiertes Tool zur Visualisierung und Analyse von wissenschaftlichen Datensätzen. Entwickelt während meiner Zeit an der Universität.",
+        "title": "BruteMove!",
+        "description": "Ein dezentrales Web3-Schachspiel mit Smart Contracts Backend und React Frontend.",
         "tags": [
-          "Python",
-          "React",
-          "D3.js",
-          "FastAPI"
+          "CosmWasm",
+          "React"
         ],
-        "githubUrl": "https://github.com/till/data-analyzer"
+        "githubUrl": "https://github.com/till/brutemove-ui",
+        "liveUrl": "https://brutemove.net",
+        "imageUrl": "/showcase-brutemove.png"
       },
       {
-        "title": "Task Management App",
-        "description": "Produktivitäts-App mit Kanban-Board, Zeiterfassung und Team-Kollaboration. Mobile-first Design mit PWA-Unterstützung.",
+        "title": "Juris Protocol",
+        "description": "Web3 Lending / Borrowing Protokoll mit CosmWasm Smart Contracts und React Frontend.",
         "tags": [
+          "CosmWasm",
           "React",
-          "Node.js",
-          "PostgreSQL",
-          "Socket.io"
+          "Next.js"
         ],
-        "githubUrl": "https://github.com/till/taskflow",
-        "liveUrl": "https://taskflow.example.com"
+        "liveUrl": "https://jurisprotocol.com",
+        "imageUrl": "/showcase-juris.png"
+      },
+      {
+        "title": "Vector Smart Chain",
+        "description": "Core Protokoll einer EVM-kompatiblen Blockchain basierend auf Cosmos-SDK und Cosmos-EVM",
+        "tags": [
+          "Cosmos-SDK",
+          "EVM",
+          "CometBFT"
+        ],
+        "liveUrl": "https://dashboard.vscblockchain.org",
+        "imageUrl": "/showcase-vsc.png"
+      },
+      {
+        "title": "CW20 Taxed",
+        "description": "Ein CW20 Token Contract mit konfigurierbarer Steuerlogik für das Cosmos-Ökosystem.",
+        "tags": [
+          "CosmWasm",
+          "Rust"
+        ],
+        "githubUrl": "https://github.com/fragwuerdig/cw20-taxed",
+        "imageUrl": "/cosmwasm.png"
+      },
+      {
+        "title": "Terra Classic Dyncomm Module",
+        "description": "Ein SDK Modul für die dynamische Validator Commission im Terra Classic Ecosystem.",
+        "tags": [
+          "Cosmos-SDK",
+          "Golang"
+        ],
+        "githubUrl": "https://github.com/classic-terra/core",
+        "imageUrl": "/terra-classic-logo.png"
       }
     ]
   },
@@ -416,26 +415,39 @@
       "submitLabel": "Nachricht senden"
     },
     "directContactTitle": "Direkter Kontakt",
-    "directLinks": [
-      {
-        "type": "email",
-        "href": "mailto:till@example.com",
-        "label": "till@example.com"
-      },
-      {
-        "type": "github",
-        "href": "https://github.com/till",
-        "label": "github.com/till"
-      },
-      {
-        "type": "linkedin",
-        "href": "https://linkedin.com/in/till",
-        "label": "linkedin.com/in/till"
-      }
-    ],
     "locationTitle": "Standort",
     "location": "Berlin, Deutschland",
     "availabilityTitle": "Verfügbarkeit",
     "availabilityBody": "Aktuell offen für neue Projekte und Zusammenarbeit. Antwort in der Regel innerhalb von 24 Stunden."
+  },
+  "shared": {
+    "socials": [
+      {
+        "type": "github",
+        "href": "https://github.com/fragwuerdig",
+        "label": "github.com/till",
+        "showInCv": true,
+        "showInContact": true
+      },
+      {
+        "type": "linkedin",
+        "href": "https://www.linkedin.com/in/till-ziegler-751368150/",
+        "label": "linkedin.com/in/till",
+        "showInCv": true,
+        "showInContact": true
+      },
+      {
+        "type": "x",
+        "href": "https://x.com/frag_dude",
+        "showInCv": true,
+        "showInContact": false
+      },
+      {
+        "type": "telegram",
+        "href": "https://t.me/LuncGoblins",
+        "showInCv": true,
+        "showInContact": false
+      }
+    ]
   }
 }
