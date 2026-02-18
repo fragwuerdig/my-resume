@@ -105,12 +105,15 @@
               "Hosting des Next.js + PostgreSQL Backends (non-vercel)"
             ],
             "skills": [
-              "TypeScript",
-              "React",
-              "Next.js",
-              "CDN",
-              "PostgreSQL",
-              "Tailwind CSS"
+              "language: TypeScript",
+              "framework: React",
+              "framework: Next.js",
+              "devops: CDN",
+              "devops: PostgreSQL",
+              "framework: Tailwind CSS",
+              "devops: Git",
+              "devops: Docker"
+
             ]
           },
           {
@@ -125,12 +128,14 @@
               "Hosting via Amplify"
             ],
             "skills": [
-              "TypeScript",
-              "React",
-              "Tailwind CSS",
-              "CosmWasm",
-              "Rust",
-              "AWS:Amplify"
+              "language: TypeScript",
+              "framework: React",
+              "framework: Tailwind CSS",
+              "framework: CosmWasm",
+              "language: Rust",
+              "devops: Amplify",
+              "devops: Git",
+              "devops: Docker"
             ]
           },
           {
@@ -144,12 +149,12 @@
               "Frontend Entwicklung der User Facing Webapplikation"
             ],
             "skills": [
-              "TypeScript",
-              "React",
-              "Next.js",
-              "Tailwind CSS",
-              "CosmWasm",
-              "Rust"
+              "language: TypeScript",
+              "framework: React",
+              "framework: Next.js",
+              "framework: Tailwind CSS",
+              "framework: CosmWasm",
+              "language: Rust"
             ]
           },
           {
@@ -163,14 +168,14 @@
               "ETH <-> VSC Token Bridge (Fullstack)"
             ],
             "skills": [
-              "Golang",
-              "Cosmos-SDK",
-              "EVM",
-              "React",
-              "Node.js",
-              "Solidity",
-              "TypeScript",
-              "Tailwind CSS"
+              "language: Golang",
+              "framework: Cosmos-SDK",
+              "framework: EVM",
+              "framework: React",
+              "framework: Node.js",
+              "language: Solidity",
+              "language: TypeScript",
+              "framework: Tailwind CSS"
             ]
           },
           {
@@ -183,9 +188,9 @@
               "Hochkonfigurierbare taxible Implementierung"
             ],
             "skills": [
-              "CosmWasm",
-              "CW20",
-              "Rust"
+              "framework: CosmWasm",
+              "framework: CW20",
+              "language: Rust"
             ]
           },
           {
@@ -200,8 +205,8 @@
               "Peer-Review von Open Source Beiträgen und Bugfixes"
             ],
             "skills": [
-              "Golang",
-              "Cosmos-SDK"
+              "language: Golang",
+              "framework: Cosmos-SDK"
             ]
           },
           {
@@ -215,12 +220,12 @@
               "Neuentwicklung / Pflege von .Net VS IDE Plugins"
             ],
             "skills": [
-              "C / C++",
-              "Linux",
-              "RTOS",
-              ".Net",
-              "Visual Studio",
-              "C#"
+              "language: C / C++",
+              "devops: Linux",
+              "framework: RTOS",
+              "framework: .Net",
+              "devops: Visual Studio",
+              "language: C#"
             ]
           },
           {
@@ -235,9 +240,8 @@
               "Entwicklung von CodeSys Komponenten (SPS & C++)"
             ],
             "skills": [
-              "TypeScript",
-              "React",
-              "Teamwork"
+              "language: TypeScript",
+              "framework: React"
             ]
           },
           {
@@ -253,13 +257,13 @@
               "Linux Kernel Module Entwicklung (C)"
             ],
             "skills": [
-              "C / C++",
-              "Python",
-              "Linux",
-              "Buildroot",
-              "Yocto",
-              "FreeRTOS",
-              "Kernel Development"
+              "language: C / C++",
+              "language: Python",
+              "devops: Linux",
+              "devops: Buildroot",
+              "devops: Yocto",
+              "devops: FreeRTOS",
+              "framework: Linux Kernel"
             ]
           },
           {
@@ -272,9 +276,9 @@
               "Utility und Tooling Programmierung Frontend (C++ / Qt5)"
             ],
             "skills": [
-              "Matlab",
-              "C / C++",
-              "Qt5"
+              "language: Matlab",
+              "language: C / C++",
+              "framework: Qt5"
             ]
           },
           {
@@ -284,10 +288,10 @@
             "to": "09/2015",
             "bullets": [],
             "skills": [
-              "Linux",
-              "Apache2",
-              "Nginx",
-              "Bash"
+              "devops: Linux",
+              "devops: Apache2",
+              "devops: Nginx",
+              "devops: Bash"
             ]
           },
           {
@@ -297,7 +301,7 @@
             "to": "10/2012",
             "bullets": [],
             "skills": [
-              "QA/QC"
+              "framework: QA/QC"
             ]
           }
         ]

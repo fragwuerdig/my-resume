@@ -1,38 +1,73 @@
 import { CVSection } from "@/components/CVSection";
-import { CVSidebar } from "@/components/CVSidebar";
+import { CVSidebar, type CategorizedSkills } from "@/components/CVSidebar";
 import type { Social } from "@/components/ui";
 import { getSiteContent } from "@/lib/content";
 
-function prioritizeStationSkills(
+type RawCategory = "language" | "framework" | "devops";
+type SidebarCategory = keyof CategorizedSkills;
+
+function parseSkill(rawSkill: string): { category: SidebarCategory; skill: string } | null {
+  const value = rawSkill.trim();
+  if (!value) return null;
+
+  const prefixed = value.match(/^([a-zA-Z]+)\s*:\s*(.+)$/);
+  if (!prefixed) {
+    return { category: "techStack", skill: value };
+  }
+
+  const rawCategory = prefixed[1].toLowerCase() as RawCategory;
+  const parsedSkill = prefixed[2].trim();
+  if (!parsedSkill) return null;
+
+  if (rawCategory === "language") return { category: "language", skill: parsedSkill };
+  if (rawCategory === "devops") return { category: "devops", skill: parsedSkill };
+  return { category: "techStack", skill: parsedSkill };
+}
+
+function prioritizeStationSkillsByCategory(
   sections: Array<{ stations: Array<{ skills: string[] }> }>
-): string[] {
-  const counts = new Map<string, { count: number; firstSeen: number }>();
+): CategorizedSkills {
+  const counts = new Map<string, { category: SidebarCategory; count: number; firstSeen: number }>();
   let index = 0;
 
   for (const section of sections) {
     for (const station of section.stations) {
       for (const rawSkill of station.skills) {
-        const skill = rawSkill.trim();
-        if (!skill) continue;
+        const parsed = parseSkill(rawSkill);
+        if (!parsed) continue;
 
-        const current = counts.get(skill);
+        const key = `${parsed.category}::${parsed.skill}`;
+        const current = counts.get(key);
         if (current) {
           current.count += 1;
         } else {
-          counts.set(skill, { count: 1, firstSeen: index });
+          counts.set(key, { category: parsed.category, count: 1, firstSeen: index });
           index += 1;
         }
       }
     }
   }
 
-  return [...counts.entries()]
+  const sorted = [...counts.entries()]
     .sort((a, b) => {
-      if (b[1].count !== a[1].count) return b[1].count - a[1].count;
-      if (a[1].firstSeen !== b[1].firstSeen) return a[1].firstSeen - b[1].firstSeen;
+      const left = a[1];
+      const right = b[1];
+      if (right.count !== left.count) return right.count - left.count;
+      if (left.firstSeen !== right.firstSeen) return left.firstSeen - right.firstSeen;
       return a[0].localeCompare(b[0]);
     })
-    .map(([skill]) => skill);
+    .map(([key, meta]) => ({
+      category: meta.category,
+      skill: key.split("::")[1] ?? "",
+    }))
+    .filter((entry) => entry.skill);
+
+  const grouped: CategorizedSkills = { language: [], techStack: [], devops: [] };
+  for (const entry of sorted) {
+    grouped[entry.category].push(entry.skill);
+  }
+
+  return grouped;
 }
 
 export default async function CVPage() {
@@ -43,7 +78,7 @@ export default async function CVPage() {
     href: social.href,
     label: social.label,
   }));
-  const prioritizedSkills = prioritizeStationSkills(content.cv.sections);
+  const skillsByCategory = prioritizeStationSkillsByCategory(content.cv.sections);
 
   return (
     <div className="card-lg overflow-hidden">
@@ -54,7 +89,7 @@ export default async function CVPage() {
           imageSrc={content.cv.sidebar.imageSrc}
           socials={socials}
           skillsTitle={content.cv.sidebar.skillsTitle}
-          skills={prioritizedSkills}
+          skillsByCategory={skillsByCategory}
           className="rounded-t-2xl"
         />
       </div>
@@ -78,7 +113,7 @@ export default async function CVPage() {
             imageSrc={content.cv.sidebar.imageSrc}
             socials={socials}
             skillsTitle={content.cv.sidebar.skillsTitle}
-            skills={prioritizedSkills}
+            skillsByCategory={skillsByCategory}
             className="rounded-r-2xl h-full"
           />
         </div>

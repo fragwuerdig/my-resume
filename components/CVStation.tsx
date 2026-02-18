@@ -22,6 +22,10 @@ export function CVStation({
     isLast = false,
     presentLabel = "today"
 }:CVStationProps) {
+    const formatSkillLabel = (skill: string) => {
+        const match = skill.match(/^[a-zA-Z]+\s*:\s*(.+)$/)
+        return match ? match[1].trim() : skill
+    }
 
     return (
         <div className="relative pb-8 last:pb-0">
@@ -48,7 +52,7 @@ export function CVStation({
                     <div className="mt-3 flex flex-wrap gap-2">
                         {skills.map((skill) => (
                             <Badge key={skill} variant="outline">
-                                {skill}
+                                {formatSkillLabel(skill)}
                             </Badge>
                         ))}
                     </div>

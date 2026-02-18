@@ -105,9 +105,9 @@
               "delivered results"
             ],
             "skills": [
-              "TypeScript",
-              "React",
-              "Teamwork"
+              "framework: TypeScript",
+              "framework: React",
+              "framework: Teamwork"
             ]
           },
           {
@@ -120,9 +120,9 @@
               "delivered results"
             ],
             "skills": [
-              "TypeScript",
-              "React",
-              "Teamwork"
+              "framework: TypeScript",
+              "framework: React",
+              "framework: Teamwork"
             ]
           }
         ]
@@ -140,9 +140,9 @@
               "Grade 1.4"
             ],
             "skills": [
-              "Research",
-              "Data Analysis",
-              "Scientific Writing"
+              "framework: Research",
+              "framework: Data Analysis",
+              "framework: Scientific Writing"
             ]
           },
           {
@@ -155,9 +155,9 @@
               "Grade 1.7"
             ],
             "skills": [
-              "Research",
-              "Data Analysis",
-              "Scientific Writing"
+              "framework: Research",
+              "framework: Data Analysis",
+              "framework: Scientific Writing"
             ]
           },
           {
@@ -169,9 +169,9 @@
               "Specialization in metal technology"
             ],
             "skills": [
-              "Research",
-              "Scientific Writing",
-              "Data Analysis"
+              "framework: Research",
+              "framework: Scientific Writing",
+              "framework: Data Analysis"
             ]
           },
           {
@@ -181,8 +181,8 @@
             "to": "2006",
             "bullets": [],
             "skills": [
-              "Mathematics",
-              "Physics"
+              "language: Mathematics",
+              "language: Physics"
             ]
           }
         ]
@@ -201,9 +201,9 @@
               "delivered results"
             ],
             "skills": [
-              "Learning",
-              "Self-Study",
-              "Problem Solving"
+              "framework: Learning",
+              "framework: Self-Study",
+              "framework: Problem Solving"
             ]
           },
           {
@@ -216,9 +216,9 @@
               "delivered results"
             ],
             "skills": [
-              "Learning",
-              "Self-Study",
-              "Problem Solving"
+              "framework: Learning",
+              "framework: Self-Study",
+              "framework: Problem Solving"
             ]
           }
         ]
