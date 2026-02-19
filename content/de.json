@@ -22,11 +22,11 @@
       "rightsReserved": "Alle Rechte vorbehalten.",
       "links": [
         {
-          "href": "/impressum",
+          "href": "/legal-notice",
           "label": "Impressum"
         },
         {
-          "href": "/datenschutz",
+          "href": "/privacy-policy",
           "label": "Datenschutz"
         }
       ]
@@ -449,5 +449,11 @@
         "showInContact": false
       }
     ]
+  },
+  "privacyPolicy": {
+    "markdownPath": "privacy_de.md"
+  },
+  "impressum": {
+    "markdownPath": "impressum_de.md"
   }
 }

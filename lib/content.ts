@@ -103,6 +103,12 @@ export interface SiteContent {
     availabilityTitle: string;
     availabilityBody: string;
   };
+  privacyPolicy: {
+    markdownPath: string;
+  };
+  impressum: {
+    markdownPath: string;
+  };
 }
 
 const CONTENT_DIR = path.join(process.cwd(), "content");

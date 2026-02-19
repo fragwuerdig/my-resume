@@ -29,6 +29,22 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
+## Contact Form Mail Setup
+
+The contact form is submitted via a Server Action (`"use server"`), so secrets stay on the server.
+
+1. Create `.env.local` based on `.env.example`.
+2. Configure these variables:
+   - `SMTP_HOST`
+   - `SMTP_PORT`
+   - `SMTP_SECURE`
+   - `SMTP_USER`
+   - `SMTP_PASS`
+   - `CONTACT_MAIL_FROM`
+   - `CONTACT_MAIL_TO`
+
+Important: Do not expose SMTP/SFTP credentials via `NEXT_PUBLIC_*`.
+
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.

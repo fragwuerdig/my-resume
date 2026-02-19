@@ -1,8 +1,102 @@
 import { Button } from "@/components/ui";
 import { getSiteContent } from "@/lib/content";
 import type { SocialType } from "@/lib/content";
+import { redirect } from "next/navigation";
+import nodemailer from "nodemailer";
 
 type ContactLinkType = Exclude<SocialType, "email">;
+type SearchParamValue = string | string[] | undefined;
+
+interface ContactPageProps {
+  searchParams?: Promise<Record<string, SearchParamValue>>;
+}
+
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const MAX_NAME_LENGTH = 120;
+const MAX_SUBJECT_LENGTH = 160;
+const MAX_MESSAGE_LENGTH = 5_000;
+
+function readFormField(formData: FormData, fieldName: string): string {
+  const value = formData.get(fieldName);
+  return typeof value === "string" ? value.trim() : "";
+}
+
+function hasParamValue(value: SearchParamValue, expected: string): boolean {
+  if (typeof value === "string") {
+    return value === expected;
+  }
+
+  if (Array.isArray(value)) {
+    return value.includes(expected);
+  }
+
+  return false;
+}
+
+function escapeHtml(value: string): string {
+  return value
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
+async function sendContactEmail({
+  name,
+  email,
+  subject,
+  message,
+}: {
+  name: string;
+  email: string;
+  subject: string;
+  message: string;
+}): Promise<void> {
+  const host = process.env.SMTP_HOST;
+  const port = Number(process.env.SMTP_PORT ?? 587);
+  const secure = process.env.SMTP_SECURE === "true";
+  const user = process.env.SMTP_USER;
+  const pass = process.env.SMTP_PASS;
+  const from = process.env.CONTACT_MAIL_FROM;
+  const to = process.env.CONTACT_MAIL_TO;
+
+  if (!host || !Number.isFinite(port) || !user || !pass || !from || !to) {
+    throw new Error(
+      "Missing mail configuration. Please set SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, CONTACT_MAIL_FROM and CONTACT_MAIL_TO."
+    );
+  }
+
+  const transporter = nodemailer.createTransport({
+    host,
+    port,
+    secure,
+    auth: {
+      user,
+      pass,
+    },
+  });
+
+  const safeName = escapeHtml(name);
+  const safeEmail = escapeHtml(email);
+  const safeSubject = escapeHtml(subject);
+  const safeMessage = escapeHtml(message).replaceAll("\n", "<br />");
+
+  await transporter.sendMail({
+    from,
+    to,
+    subject: `Website Contact: ${subject}`,
+    text: `Name: ${name}\nEmail: ${email}\nSubject: ${subject}\n\nMessage:\n${message}`,
+    html: `
+        <h2>Neue Anfrage ueber das Kontaktformular</h2>
+        <p><strong>Name:</strong> ${safeName}</p>
+        <p><strong>Email:</strong> ${safeEmail}</p>
+        <p><strong>Betreff:</strong> ${safeSubject}</p>
+        <p><strong>Nachricht:</strong><br />${safeMessage}</p>
+      `,
+    replyTo: email,
+  });
+}
 
 function formatContactLinkLabel(href: string): string {
   try {
@@ -47,8 +141,47 @@ function ContactIcon({ type }: { type: ContactLinkType }) {
   );
 }
 
-export default async function ContactPage() {
+export default async function ContactPage({ searchParams }: ContactPageProps) {
+  async function submitContactForm(formData: FormData) {
+    "use server";
+
+    const name = readFormField(formData, "name");
+    const email = readFormField(formData, "email").toLowerCase();
+    const subject = readFormField(formData, "subject") || "No subject";
+    const message = readFormField(formData, "message");
+
+    const isInvalid =
+      !name ||
+      !email ||
+      !message ||
+      !EMAIL_REGEX.test(email) ||
+      name.length > MAX_NAME_LENGTH ||
+      subject.length > MAX_SUBJECT_LENGTH ||
+      message.length > MAX_MESSAGE_LENGTH;
+
+    if (isInvalid) {
+      redirect("/contact?error=1");
+    }
+
+    try {
+      await sendContactEmail({
+        name,
+        email,
+        subject,
+        message,
+      });
+    } catch (error) {
+      console.error("Failed to submit contact form:", error);
+      redirect("/contact?error=1");
+    }
+
+    redirect("/contact?sent=1");
+  }
+
   const content = await getSiteContent();
+  const resolvedSearchParams = searchParams ? await searchParams : undefined;
+  const isSuccess = hasParamValue(resolvedSearchParams?.sent, "1");
+  const isError = hasParamValue(resolvedSearchParams?.error, "1");
   const directLinks = (content.shared?.socials ?? []).filter(
     (social) => social.showInContact !== false
   );
@@ -58,9 +191,19 @@ export default async function ContactPage() {
       <section className="px-6 py-12 md:px-12 md:py-16">
         <h1 className="text-heading-1 mb-2">{content.contact.title}</h1>
         <p className="text-body-sm mb-10 max-w-xl">{content.contact.intro}</p>
+        {isSuccess ? (
+          <div className="mb-8 rounded-lg border border-green-500/40 bg-green-500/10 px-4 py-3 text-sm text-green-200">
+            Danke! Deine Nachricht wurde erfolgreich versendet.
+          </div>
+        ) : null}
+        {isError ? (
+          <div className="mb-8 rounded-lg border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm text-red-200">
+            Nachricht konnte nicht versendet werden. Bitte versuche es spaeter erneut.
+          </div>
+        ) : null}
 
         <div className="grid md:grid-cols-2 gap-12">
-          <form className="space-y-6">
+          <form action={submitContactForm} className="space-y-6">
             <div>
               <label htmlFor="name" className="block text-sm font-medium text-text-primary mb-2">
                 {content.contact.form.nameLabel}
