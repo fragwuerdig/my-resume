@@ -88,7 +88,7 @@ async function sendContactEmail({
     subject: `Website Contact: ${subject}`,
     text: `Name: ${name}\nEmail: ${email}\nSubject: ${subject}\n\nMessage:\n${message}`,
     html: `
-        <h2>Neue Anfrage ueber das Kontaktformular</h2>
+        <h2>Neue Anfrage über das Kontaktformular</h2>
         <p><strong>Name:</strong> ${safeName}</p>
         <p><strong>Email:</strong> ${safeEmail}</p>
         <p><strong>Betreff:</strong> ${safeSubject}</p>
@@ -198,7 +198,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
         ) : null}
         {isError ? (
           <div className="mb-8 rounded-lg border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm text-red-200">
-            Nachricht konnte nicht versendet werden. Bitte versuche es spaeter erneut.
+            Nachricht konnte nicht versendet werden. Bitte versuche es später erneut.
           </div>
         ) : null}
 

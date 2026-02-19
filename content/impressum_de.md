@@ -1,36 +1,36 @@
 # Impressum
 
-## Angaben gemaess § 5 TMG
+## Angaben gemäß § 5 TMG
 
 Till Ziegler  
 Friedrichshagener Str. 1-4  
-15566 Schoeneiche bei Berlin  
+15566 Schöneiche
 Deutschland
 
 ## Kontakt
 
-Kontakt ausschliesslich ueber das Kontaktformular auf dieser Website.
+Kontakt ausschließlich über das Kontaktformular auf dieser Website.
 
 ## Umsatzsteuer
 
-Umsatzsteuer-Identifikationsnummer gemaess § 27 a Umsatzsteuergesetz:  
-**[falls vorhanden bitte ergaenzen]**
+Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:  
+**[falls vorhanden bitte ergänzen]**
 
-## Verantwortlich fuer den Inhalt nach § 18 Abs. 2 MStV
+## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
 Till Ziegler  
 Friedrichshagener Str. 1-4  
-15566 Schoeneiche bei Berlin  
+15566 Schöneiche
 Deutschland
 
-## Haftung fuer Inhalte
+## Haftung für Inhalte
 
-Die Inhalte dieser Website wurden mit groesster Sorgfalt erstellt. Fuer die Richtigkeit, Vollstaendigkeit und Aktualitaet der Inhalte kann jedoch keine Gewaehr uebernommen werden.
+Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte kann jedoch keine Gewähr übernommen werden.
 
-## Haftung fuer Links
+## Haftung für Links
 
-Diese Website enthaelt Links zu externen Websites Dritter, auf deren Inhalte kein Einfluss besteht. Deshalb kann fuer diese fremden Inhalte auch keine Gewaehr uebernommen werden. Fuer die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber verantwortlich.
+Diese Website enthält Links zu externen Websites Dritter, auf deren Inhalte kein Einfluss besteht. Deshalb kann für diese fremden Inhalte auch keine Gewähr übernommen werden. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber verantwortlich.
 
 ## Urheberrecht
 
-Die auf dieser Website erstellten Inhalte und Werke unterliegen dem deutschen Urheberrecht. Vervielfaeltigung, Bearbeitung, Verbreitung und jede Art der Verwertung ausserhalb der Grenzen des Urheberrechts beduerfen der vorherigen schriftlichen Zustimmung des jeweiligen Urhebers.
+Die auf dieser Website erstellten Inhalte und Werke unterliegen dem deutschen Urheberrecht. Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechts bedürfen der vorherigen schriftlichen Zustimmung des jeweiligen Urhebers.

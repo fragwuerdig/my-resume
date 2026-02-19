@@ -4,7 +4,7 @@
 
 Till Ziegler  
 Friedrichshagener Str. 1-4  
-15566 Schoeneiche bei Berlin  
+15566 Schöneiche 
 Germany
 
 ## Contact
@@ -20,7 +20,7 @@ VAT identification number pursuant to Section 27a German VAT Act:
 
 Till Ziegler  
 Friedrichshagener Str. 1-4  
-15566 Schoeneiche bei Berlin  
+15566 Schöneiche
 Germany
 
 ## Liability for Content

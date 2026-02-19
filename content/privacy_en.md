@@ -7,7 +7,7 @@ Last updated: February 18, 2026
 The controller responsible for data processing on this website within the meaning of Art. 4(7) GDPR is:
 
 **Till Ziegler**  
-**Friedrichshagener Str. 1-4, 15566 Schöneiche bei Berlin**  
+**Friedrichshagener Str. 1-4, 15566 Schöneiche**  
 Contact is provided exclusively via the contact form on this website.
 
 ## 2. General Information on Data Processing
@@ -26,7 +26,7 @@ Data processor for hosting:
 
 **OVH GmbH**  
 Managing Directors: Miroslaw Klaba, Caroline Comet Fraigneau  
-Oskar-Jager-Strasse 173/K6, 50825 Cologne, Germany  
+Oskar-Jäger-Straße 173/K6, 50825 Cologne, Germany  
 VAT ID: DE245768940  
 Commercial Register Cologne: HRB 122481
 
