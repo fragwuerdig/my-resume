@@ -264,6 +264,42 @@ body {
   background-color: var(--color-border);
 }
 
+.cv-station {
+  overflow: visible;
+}
+
+.cv-station-summary {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.cv-station-toggle {
+  position: relative;
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.2rem;
+  border: 1px solid var(--color-border);
+  border-radius: 9999px;
+  background-color: var(--color-surface-alt);
+  color: var(--color-accent);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color var(--transition-base), border-color var(--transition-base), color var(--transition-base);
+}
+
+.cv-station-toggle:hover {
+  background-color: var(--color-accent-light);
+  border-color: var(--color-accent);
+}
+
+.cv-station-content {
+  padding-top: 0.5rem;
+}
+
 /* Profile Image */
 .profile-image {
   border-radius: 50%;
@@ -391,7 +427,7 @@ ul li::marker {
 /* Print */
 @page {
   size: A4;
-  margin: 12mm;
+  margin: 16mm 8mm 8mm;
 }
 
 @media print {
@@ -418,6 +454,75 @@ ul li::marker {
 
   .sticky-sidebar {
     position: static !important;
+  }
+
+  .print-cv-cover {
+    min-height: calc(297mm - 16mm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .print-cv-cover .sticky-sidebar {
+    width: 100%;
+  }
+
+  .print-section-start {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .section-title {
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.5rem;
+  }
+
+  .text-heading-2 {
+    font-size: 1.5rem;
+  }
+
+  .text-heading-4 {
+    font-size: 1.1rem;
+  }
+
+  .text-body {
+    font-size: 0.94rem;
+    line-height: 1.45;
+  }
+
+  .text-body-sm {
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
+
+  .text-caption {
+    font-size: 0.76rem;
+  }
+
+  .badge {
+    padding: 0.16rem 0.55rem;
+    font-size: 0.76rem;
+  }
+
+  .profile-image {
+    border-width: 3px;
+  }
+
+  .cv-station-content {
+    padding-top: 0.3rem;
+  }
+
+  ul {
+    padding-left: 1rem;
+  }
+
+  ul li {
+    padding-top: 0.05rem;
+    padding-bottom: 0.05rem;
   }
 
   .timeline-line {
@@ -452,6 +557,10 @@ ul li::marker {
   }
 
   .print-cv-trigger {
+    display: none !important;
+  }
+
+  .cv-station-toggle {
     display: none !important;
   }
 }
