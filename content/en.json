@@ -57,7 +57,7 @@
     "printButtonLabel": "Print CV",
     "profile": {
       "title": "Profile",
-      "text": "Versatile software engineer with a background in physics and a focus on modern web and backend technologies, most recently with strong emphasis on Web3 development in the Cosmos and EVM ecosystems. I combine analytical thinking with pragmatic execution to turn complex requirements into robust, maintainable, and user-friendly solutions. Clean architecture, clear team communication, and continuous improvement of engineering processes are central to how I work."
+      "text": "Versatile software engineer with a background in physics and a focus on modern embedded devices as well as web and backend technologies, most recently with strong emphasis on Web3 development in the Cosmos and EVM ecosystems. I combine analytical thinking with pragmatic execution to turn complex requirements into robust, maintainable, and user-friendly solutions. Clean architecture, clear team communication, and continuous improvement of engineering processes are central to how I work."
     },
     "sidebar": {
       "name": "Till Ziegler",
@@ -113,7 +113,7 @@
             ]
           },
           {
-            "title": "Full-Stack Web2 / Web3 Engineer",
+            "title": "Full-Stack Web3 Engineer",
             "where": "Juris Protocol",
             "from": "12/2024",
             "bullets": [
@@ -212,8 +212,10 @@
               "Developed CodeSys components (PLC and C++)"
             ],
             "skills": [
-              "language: TypeScript",
-              "framework: React"
+              "language: C / C++",
+              "devops: FreeRTOS",
+              "devops: Linux",
+              "framework: CodeSys"
             ]
           },
           {
@@ -235,7 +237,8 @@
               "devops: Buildroot",
               "devops: Yocto",
               "devops: FreeRTOS",
-              "framework: Linux Kernel"
+              "framework: Linux Kernel",
+              "framework: ARM Cortex"
             ]
           },
           {

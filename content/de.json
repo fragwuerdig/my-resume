@@ -57,7 +57,7 @@
     "printButtonLabel": "CV drucken",
     "profile": {
       "title": "Profil",
-      "text": "Vielseitiger Softwareentwickler mit Hintergrund in Physik und einem Fokus auf moderne Web- und Backend-Technologien - zuletzt insbesondere Web3-Entwicklung im Cosmos- oder EVM-Ökosystem. Ich verbinde analytisches Denken mit pragmatischer Umsetzung, um komplexe Anforderungen in robuste, wartbare und benutzerfreundliche Lösungen zu überführen. Besonders wichtig sind mir saubere Architektur, klare Kommunikation im Team und die kontinuierliche Verbesserung von Entwicklungsprozessen."
+      "text": "Vielseitiger Softwareentwickler mit Hintergrund in Physik und einem Fokus auf moderne Embedded Devices sowie Web- und Backend-Technologien - zuletzt insbesondere Web3-Entwicklung im Cosmos- oder EVM-Ökosystem. Ich verbinde analytisches Denken mit pragmatischer Umsetzung, um komplexe Anforderungen in robuste, wartbare und benutzerfreundliche Lösungen zu überführen. Besonders wichtig sind mir saubere Architektur, klare Kommunikation im Team und die kontinuierliche Verbesserung von Entwicklungsprozessen."
     },
     "sidebar": {
       "name": "Till Ziegler",
@@ -113,7 +113,7 @@
             ]
           },
           {
-            "title": "Fullstack Web2 / Web3 Entwickler",
+            "title": "Fullstack Web3 Entwickler",
             "where": "Juris Protocol",
             "from": "12/2024",
             "bullets": [
@@ -212,8 +212,10 @@
               "Entwicklung von CodeSys Komponenten (SPS & C++)"
             ],
             "skills": [
-              "language: TypeScript",
-              "framework: React"
+              "language: C / C++",
+              "devops: FreeRTOS",
+              "devops: Linux",
+              "framework: CodeSys"
             ]
           },
           {
@@ -235,7 +237,8 @@
               "devops: Buildroot",
               "devops: Yocto",
               "devops: FreeRTOS",
-              "framework: Linux Kernel"
+              "framework: Linux Kernel",
+              "framework: ARM Cortex"
             ]
           },
           {

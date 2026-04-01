@@ -45,12 +45,13 @@ export default async function CVPage() {
             <p className="text-body-sm leading-relaxed">{content.cv.profile.text}</p>
           </div>
 
-          {content.cv.sections.map((section) => (
+          {content.cv.sections.map((section, index) => (
             <CVSection
               key={section.title}
               title={section.title}
               stations={section.stations}
               presentLabel={content.cv.presentLabel}
+              printBreakBefore={index > 0}
             />
           ))}
         </div>
