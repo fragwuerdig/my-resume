@@ -43,6 +43,8 @@ The contact form is submitted via a Server Action (`"use server"`), so secrets s
    - `CONTACT_MAIL_FROM`
    - `CONTACT_MAIL_TO`
 
+If the mail configuration is incomplete, the contact page hides the form and only shows the direct contact section. `SMTP_PORT` (default `587`) and `SMTP_SECURE` (default `false`) are optional.
+
 Important: Do not expose SMTP/SFTP credentials via `NEXT_PUBLIC_*`.
 
 ## Deploy on Vercel

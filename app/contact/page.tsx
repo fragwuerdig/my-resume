@@ -42,6 +42,22 @@ function escapeHtml(value: string): string {
     .replaceAll("'", "&#039;");
 }
 
+function getMailConfig() {
+  const host = process.env.SMTP_HOST;
+  const port = Number(process.env.SMTP_PORT ?? 587);
+  const secure = process.env.SMTP_SECURE === "true";
+  const user = process.env.SMTP_USER;
+  const pass = process.env.SMTP_PASS;
+  const from = process.env.CONTACT_MAIL_FROM;
+  const to = process.env.CONTACT_MAIL_TO;
+
+  if (!host || !Number.isFinite(port) || !user || !pass || !from || !to) {
+    return null;
+  }
+
+  return { host, port, secure, user, pass, from, to };
+}
+
 async function sendContactEmail({
   name,
   email,
@@ -53,19 +69,15 @@ async function sendContactEmail({
   subject: string;
   message: string;
 }): Promise<void> {
-  const host = process.env.SMTP_HOST;
-  const port = Number(process.env.SMTP_PORT ?? 587);
-  const secure = process.env.SMTP_SECURE === "true";
-  const user = process.env.SMTP_USER;
-  const pass = process.env.SMTP_PASS;
-  const from = process.env.CONTACT_MAIL_FROM;
-  const to = process.env.CONTACT_MAIL_TO;
+  const config = getMailConfig();
 
-  if (!host || !Number.isFinite(port) || !user || !pass || !from || !to) {
+  if (!config) {
     throw new Error(
       "Missing mail configuration. Please set SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, CONTACT_MAIL_FROM and CONTACT_MAIL_TO."
     );
   }
+
+  const { host, port, secure, user, pass, from, to } = config;
 
   const transporter = nodemailer.createTransport({
     host,
@@ -179,6 +191,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
   }
 
   const content = await getSiteContent();
+  const showForm = getMailConfig() !== null;
   const resolvedSearchParams = searchParams ? await searchParams : undefined;
   const isSuccess = hasParamValue(resolvedSearchParams?.sent, "1");
   const isError = hasParamValue(resolvedSearchParams?.error, "1");
@@ -190,7 +203,9 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
     <div className="card-lg">
       <section className="px-6 py-12 md:px-12 md:py-16">
         <h1 className="text-heading-1 mb-2">{content.contact.title}</h1>
-        <p className="text-body-sm mb-10 max-w-xl">{content.contact.intro}</p>
+        <p className="text-body-sm mb-10 max-w-xl">
+          {showForm ? content.contact.intro : content.contact.introWithoutForm}
+        </p>
         {isSuccess ? (
           <div className="mb-8 rounded-lg border border-green-500/40 bg-green-500/10 px-4 py-3 text-sm text-green-200">
             Danke! Deine Nachricht wurde erfolgreich versendet.
@@ -202,67 +217,69 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
           </div>
         ) : null}
 
-        <div className="grid md:grid-cols-2 gap-12">
-          <form action={submitContactForm} className="space-y-6">
-            <div>
-              <label htmlFor="name" className="block text-sm font-medium text-text-primary mb-2">
-                {content.contact.form.nameLabel}
-              </label>
-              <input
-                type="text"
-                id="name"
-                name="name"
-                required
-                className="w-full px-4 py-3 rounded-lg border border-border bg-surface text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all"
-                placeholder={content.contact.form.namePlaceholder}
-              />
-            </div>
+        <div className={showForm ? "grid md:grid-cols-2 gap-12" : "max-w-xl"}>
+          {showForm ? (
+            <form action={submitContactForm} className="space-y-6">
+              <div>
+                <label htmlFor="name" className="block text-sm font-medium text-text-primary mb-2">
+                  {content.contact.form.nameLabel}
+                </label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  className="w-full px-4 py-3 rounded-lg border border-border bg-surface text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all"
+                  placeholder={content.contact.form.namePlaceholder}
+                />
+              </div>
 
-            <div>
-              <label htmlFor="email" className="block text-sm font-medium text-text-primary mb-2">
-                {content.contact.form.emailLabel}
-              </label>
-              <input
-                type="email"
-                id="email"
-                name="email"
-                required
-                className="w-full px-4 py-3 rounded-lg border border-border bg-surface text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all"
-                placeholder={content.contact.form.emailPlaceholder}
-              />
-            </div>
+              <div>
+                <label htmlFor="email" className="block text-sm font-medium text-text-primary mb-2">
+                  {content.contact.form.emailLabel}
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  className="w-full px-4 py-3 rounded-lg border border-border bg-surface text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all"
+                  placeholder={content.contact.form.emailPlaceholder}
+                />
+              </div>
 
-            <div>
-              <label htmlFor="subject" className="block text-sm font-medium text-text-primary mb-2">
-                {content.contact.form.subjectLabel}
-              </label>
-              <input
-                type="text"
-                id="subject"
-                name="subject"
-                className="w-full px-4 py-3 rounded-lg border border-border bg-surface text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all"
-                placeholder={content.contact.form.subjectPlaceholder}
-              />
-            </div>
+              <div>
+                <label htmlFor="subject" className="block text-sm font-medium text-text-primary mb-2">
+                  {content.contact.form.subjectLabel}
+                </label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  className="w-full px-4 py-3 rounded-lg border border-border bg-surface text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all"
+                  placeholder={content.contact.form.subjectPlaceholder}
+                />
+              </div>
 
-            <div>
-              <label htmlFor="message" className="block text-sm font-medium text-text-primary mb-2">
-                {content.contact.form.messageLabel}
-              </label>
-              <textarea
-                id="message"
-                name="message"
-                rows={5}
-                required
-                className="w-full px-4 py-3 rounded-lg border border-border bg-surface text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all resize-none"
-                placeholder={content.contact.form.messagePlaceholder}
-              />
-            </div>
+              <div>
+                <label htmlFor="message" className="block text-sm font-medium text-text-primary mb-2">
+                  {content.contact.form.messageLabel}
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows={5}
+                  required
+                  className="w-full px-4 py-3 rounded-lg border border-border bg-surface text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all resize-none"
+                  placeholder={content.contact.form.messagePlaceholder}
+                />
+              </div>
 
-            <Button type="submit" variant="primary" className="w-full sm:w-auto">
-              {content.contact.form.submitLabel}
-            </Button>
-          </form>
+              <Button type="submit" variant="primary" className="w-full sm:w-auto">
+                {content.contact.form.submitLabel}
+              </Button>
+            </form>
+          ) : null}
 
           <div className="space-y-8">
             <div>

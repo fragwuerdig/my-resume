@@ -406,6 +406,7 @@
   "contact": {
     "title": "Kontakt",
     "intro": "Haben Sie Fragen oder möchten Sie zusammenarbeiten? Füllen Sie das Formular aus oder kontaktieren Sie mich direkt.",
+    "introWithoutForm": "Haben Sie Fragen oder möchten Sie zusammenarbeiten? Kontaktieren Sie mich gerne direkt.",
     "form": {
       "nameLabel": "Name",
       "namePlaceholder": "Ihr Name",

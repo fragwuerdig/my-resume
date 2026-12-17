@@ -86,6 +86,7 @@ export interface SiteContent {
   contact: {
     title: string;
     intro: string;
+    introWithoutForm: string;
     form: {
       nameLabel: string;
       namePlaceholder: string;
