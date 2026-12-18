@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "till-resume",
+  "account_id": "b1fc01deda6a552440bd3f2e5a252652",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "routes": [
+    { "pattern": "tillziegler.com", "custom_domain": true },
+    { "pattern": "www.tillziegler.com", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}

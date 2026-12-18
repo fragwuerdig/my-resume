@@ -1,5 +1,6 @@
-import { promises as fs } from "node:fs";
-import path from "node:path";
+import deContent from "@/content/de.json";
+import enContent from "@/content/en.json";
+import { markdownFiles } from "@/lib/markdown.generated";
 import { getCurrentLocale, type Locale } from "@/lib/i18n";
 
 export type SocialType = "github" | "x" | "telegram" | "linkedin" | "email";
@@ -112,7 +113,7 @@ export interface SiteContent {
   };
 }
 
-const CONTENT_DIR = path.join(process.cwd(), "content");
+const CONTENT_FILES: Record<Locale, unknown> = { de: deContent, en: enContent };
 
 type LegacyContent = SiteContent & {
   shared?: SiteContent["shared"];
@@ -174,9 +175,8 @@ function normalizeSharedSocials(content: LegacyContent): SiteContent {
 }
 
 async function loadContentFile(locale: Locale): Promise<SiteContent> {
-  const file = path.join(CONTENT_DIR, `${locale}.json`);
-  const raw = await fs.readFile(file, "utf-8");
-  const parsed = JSON.parse(raw) as LegacyContent;
+  // Deep-copy so callers can't mutate the shared module-level object.
+  const parsed = structuredClone(CONTENT_FILES[locale]) as LegacyContent;
   return normalizeSharedSocials(parsed);
 }
 
@@ -187,4 +187,12 @@ export async function getSiteContent(locale?: Locale): Promise<SiteContent> {
 
   const activeLocale = await getCurrentLocale();
   return loadContentFile(activeLocale);
+}
+
+export function getMarkdownContent(markdownPath: string): string {
+  const markdown = markdownFiles[markdownPath];
+  if (markdown === undefined) {
+    throw new Error(`Unknown markdown file: ${markdownPath}`);
+  }
+  return markdown;
 }

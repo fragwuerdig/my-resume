@@ -1,21 +1,10 @@
-import { promises as fs } from "node:fs";
-import path from "node:path";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { getSiteContent } from "@/lib/content";
-
-async function loadMarkdownFromContent(markdownPath: string): Promise<string> {
-  const contentRoot = path.join(process.cwd(), "content");
-  const resolvedPath = path.resolve(contentRoot, markdownPath);
-  if (!resolvedPath.startsWith(contentRoot + path.sep)) {
-    throw new Error(`Invalid markdown path: ${markdownPath}`);
-  }
-  return fs.readFile(resolvedPath, "utf8");
-}
+import { getMarkdownContent, getSiteContent } from "@/lib/content";
 
 export default async function PrivacyPolicyPage() {
   const content = await getSiteContent();
-  const markdown = await loadMarkdownFromContent(content.privacyPolicy.markdownPath);
+  const markdown = getMarkdownContent(content.privacyPolicy.markdownPath);
 
   return (
     <div className="card-lg">
