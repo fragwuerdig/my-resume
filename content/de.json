@@ -70,9 +70,26 @@
         "title": "Werdegang",
         "stations": [
           {
+            "title": "Blockchain Engineer",
+            "where": "Zigchain",
+            "from": "03/2026",
+            "bullets": [
+              "Betreuung, Weiterentwicklung und Fehlerbehebung des L1 Cores",
+              "Betreuung, Entwicklung und Review von Solidity Smart Contracts",
+              "Entwurf und Review von Architekturen"
+            ],
+            "skills": [
+              "language: Golang",
+              "language: Solidity",
+              "framework: Cosmos-SDK",
+              "framework: Cosmos-EVM"
+            ]
+          },
+          {
             "title": "Fullstack Web2 Entwickler",
             "where": "OneCrypto",
             "from": "09/2025",
+            "to": "12/2025",
             "bullets": [
               "Freelance Projekt und Tech Support",
               "Fullstack Web2 Anwendung für Krypto-Education",
